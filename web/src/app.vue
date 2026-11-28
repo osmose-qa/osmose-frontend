@@ -15,8 +15,8 @@ th {
   text-align: center;
 }
 
-a:visited {
-  color: #551a8b;
+a, a:visited {
+  color: #007bff;
 }
 
 .thead-dark a {
