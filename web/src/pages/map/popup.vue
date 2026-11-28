@@ -247,7 +247,7 @@
               :title="$t('Help')"
               @click.stop.prevent="doc(item, classs)"
             >
-              ℹ <translate>Help</translate>
+              🛈 <translate>Help</translate>
             </a>
             <a
               class="false_positive btn btn-danger btn-sm"

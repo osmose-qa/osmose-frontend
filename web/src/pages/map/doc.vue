@@ -40,7 +40,7 @@
     </div>
 
     <div v-else>
-      <h5>ℹ {{ title }}</h5>
+      <h5>🛈 {{ title }}</h5>
 
       <template v-if="detail">
         <p v-html="detail"></p>

@@ -22,7 +22,7 @@ export default class ControlLayers implements IControl {
 
     const button = `
     <button class='maplibregl-ctrl-toggle'
-      <span>▤</span>
+      <span>🗺</span>
     </button>
     `
     controlContainer.innerHTML = button
