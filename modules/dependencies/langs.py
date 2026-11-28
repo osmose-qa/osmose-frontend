@@ -17,6 +17,7 @@ def parse_accept_language(request: Request, langs: List[str]) -> List[str]:
 
 
 async def langs(request: Request) -> Optional[List[str]]:
+    request.state.vary_accept_language = True
     param_lang = request.query_params.get("langs")
     langs: List[str] = param_lang.split(",") if param_lang else ["auto"]
     if langs:

@@ -5,6 +5,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.openapi.utils import get_openapi
 
 from modules.dependencies import database
+from modules.fastapi_utils import install_vary_accept_language_middleware
 
 from . import false_positive, issue, issues, issues_tiles, meta_0_3, user
 
@@ -15,6 +16,7 @@ openapi_tags = [
 ]
 
 app = FastAPI(openapi_tags=openapi_tags)
+install_vary_accept_language_middleware(app)
 
 
 def custom_openapi():

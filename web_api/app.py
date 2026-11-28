@@ -13,6 +13,7 @@ from starlette.middleware.sessions import SessionMiddleware
 
 from modules import utils
 from modules.dependencies import database, langs
+from modules.fastapi_utils import install_vary_accept_language_middleware
 from modules.utils import LangsNegociation
 
 from . import byuser, editor, false_positive, issue, issues, map
@@ -26,6 +27,7 @@ openapi_tags = [
 ]
 
 app = FastAPI(openapi_tags=openapi_tags)
+install_vary_accept_language_middleware(app)
 
 
 def custom_openapi() -> Dict[str, Any]:

@@ -6,10 +6,12 @@ from api import app as api
 from control import app as control
 from modules import utils
 from modules.dependencies import langs
+from modules.fastapi_utils import install_vary_accept_language_middleware
 from modules.utils import LangsNegociation
 from web_api import app as web_api
 
 app = FastAPI()
+install_vary_accept_language_middleware(app)
 
 
 @app.on_event("startup")
