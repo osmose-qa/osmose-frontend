@@ -110,37 +110,20 @@ WHERE
             params.source[0][0],
             params.classs[0],
         )
-    elif (
-        params.item
-        and len(params.item) == 1
-        and params.classs
-        and len(params.classs) == 1
-    ):
+    elif params.item and ("," in params.item or "x" in params.item):
+        if params.item == "xxxx":
+            return "all"
+        else:
+            return params.item
+    elif params.item and params.classs and len(params.classs) == 1:
         return await db.fetchval(
-            """
-SELECT
-    title->'en'
-FROM
-    class
-WHERE
-    class=$1 AND
-    item=$2
-LIMIT 1
-""",
+            "SELECT title->'en' FROM class WHERE class=$1 AND item=$2 LIMIT 1",
             params.classs[0],
             int(params.item[0]),
         )
-    elif params.item and len(params.item) == 1:
+    elif params.item:
         return await db.fetchval(
-            """
-SELECT
-    menu->'en'
-FROM
-    items
-WHERE
-    item=$1
-LIMIT 1
-""",
+            "SELECT menu->'en' FROM items WHERE item=$1 LIMIT 1",
             int(params.item[0]),
         )
     else:
@@ -149,18 +132,9 @@ LIMIT 1
 
 async def get_src(db: Connection, params: Params) -> str:
     ret = []
-    if params.item:
-        r = await db.fetchval(
-            "SELECT menu->'en' FROM items WHERE {0}".format(
-                query._build_where_item("items", params.item)
-            )
-        )
-        if r:
-            ret.append(r)
-
     if params.item and params.classs:
         r = await db.fetchval(
-            "SELECT title->'en' FROM class WHERE {0} AND {1};".format(
+            "SELECT title->'en' FROM class WHERE {0} AND {1} LIMIT 1;".format(
                 query._build_where_item("class", params.item),
                 query._build_where_class("class", params.classs),
             )
@@ -170,7 +144,8 @@ async def get_src(db: Connection, params: Params) -> str:
 
     if params.source and len(params.source) == 1:
         r = await db.fetchrow(
-            "SELECT country, analyser FROM sources WHERE id = $1;", params.source[0][0]
+            "SELECT country, analyser FROM sources WHERE id = $1 LIMIT 1;",
+            params.source[0][0],
         )
         if r:
             ret.append(r[0])
@@ -193,7 +168,7 @@ async def make_plt(db: Connection, params: Params, format: str) -> Union[str, by
     data = await get_data(db, params)
     text = await get_text(db, params)
     src = await get_src(db, params)
-    return plot(data, text + " " + src, format)
+    return plot(data, text + " - " + src, format)
 
 
 def plot(data, title: str, format: str) -> Union[str, bytes]:
