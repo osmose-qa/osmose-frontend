@@ -11,7 +11,7 @@
       <div class="bulle_msg">
         <div class="bulle_row bulle_err">
           <h5>
-            <span :class="`severity-level severity-level-${level}`"></span>{{ title.auto }}
+            <span :class="`severity-level severity-level-${level}`" :title="$t('Severity level {level}', { level: level })"></span>{{ title.auto }}
           </h5>
           <div v-if="subtitle">{{ subtitle.auto }}</div>
           <a

@@ -152,7 +152,7 @@
             <li>
               <router-link :to="`../byuser/${user}?level=1`">
                 {{
-                  $t('Level {level} issues ({count})', {
+                  $t('Severity level {level} issues: ({count})', {
                     level: 1,
                     count: user_error_count[1],
                   })
@@ -162,7 +162,7 @@
             <li>
               <router-link :to="`../byuser/${user}?level=2`">
                 {{
-                  $t('Level {level} issues ({count})', {
+                  $t('Severity level {level} issues: ({count})', {
                     level: 2,
                     count: user_error_count[2],
                   })
@@ -172,7 +172,7 @@
             <li>
               <router-link :to="`../byuser/${user}?level=3`">
                 {{
-                  $t('Level {level} issues ({count})', {
+                  $t('Severity level {level} issues: ({count})', {
                     level: 3,
                     count: user_error_count[3],
                   })
