@@ -43,7 +43,7 @@
           <a
             v-if="elem.type == 'relation'"
             target="_blank"
-            :href="`http://polygons.openstreetmap.fr/?id=${elem.id}`"
+            :href="`http://polygons.openstreetmap.fr/relation/${elem.id}`"
           >
             analyser
           </a>
