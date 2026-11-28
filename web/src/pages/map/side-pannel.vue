@@ -38,13 +38,26 @@ export default Vue.extend({
       default: undefined,
       required: false,
     },
+    storageKey: {
+      type: String as PropType<string>,
+      default: undefined,
+      required: false,
+    },
   },
 
   data(): {
     showCurrent: Boolean
   } {
+    let showCurrent = this.showInitial
+    if (this.storageKey) {
+      const value = localStorage.getItem(this.storageKey)
+      if (value === 'true' || value === 'false') {
+        showCurrent = value === 'true'
+      }
+    }
+
     return {
-      showCurrent: this.showInitial,
+      showCurrent,
     }
   },
 
@@ -61,6 +74,12 @@ export default Vue.extend({
           }
         )
         this.map.addControl(toogleControl, this.position)
+      }
+    },
+
+    showCurrent(value: boolean): void {
+      if (this.storageKey) {
+        localStorage.setItem(this.storageKey, String(value))
       }
     },
   },

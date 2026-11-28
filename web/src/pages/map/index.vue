@@ -63,6 +63,7 @@
           ref="doc"
           :map="map"
           position="top-right"
+          storage-key="doc-panel-visible"
           menuText="🛈"
           menuTitle="Doc"
           class="side-pannel"
