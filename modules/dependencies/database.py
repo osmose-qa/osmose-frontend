@@ -1,3 +1,4 @@
+import asyncio
 import json
 from typing import AsyncGenerator, Dict, List, Union
 
@@ -11,14 +12,20 @@ class Database:
     pool: Pool
 
     async def create_pool(self) -> None:
-        pool = await create_pool(
-            dsn=utils.db_dsn,
-            init=add_json_support,
-        )
-        if pool:
-            self.pool = pool
-        else:
-            raise RuntimeError("Cannot create pool")
+        retries = 3
+        retry_delay = 2.0
+
+        for attempt in range(retries):
+            try:
+                self.pool = await create_pool(
+                    dsn=utils.db_dsn,
+                    init=add_json_support,
+                )
+                return
+            except Exception:
+                if attempt == retries - 1:
+                    raise
+                await asyncio.sleep(retry_delay)
 
 
 database = Database()
