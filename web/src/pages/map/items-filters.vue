@@ -3,6 +3,7 @@
     <div class="form-group row">
       <label for="level" class="col-sm-3 col-form-label">
         <translate>Severity</translate>
+        <span :title="$t('Show only issues with specific severity levels: 1. High, 2. Normal and 3. Low.')">🛈</span>
       </label>
       <div class="col-sm-9">
         <select v-model="state.level" class="form-control form-control-sm">
@@ -29,6 +30,7 @@
     <div class="form-group row">
       <label for="fixable" class="col-sm-3 col-form-label">
         <translate>Fixable</translate>
+        <span :title="$t('Show issues which have proposed corrections. Online: A fix that can be applied using the online Osmose tags editor. JOSM: Fixes that require a more advanced editor like JOSM. These fixes need a manual repositioning of object in addition to modifying the tags.')">🛈</span>
       </label>
       <div class="col-sm-9">
         <select
@@ -47,6 +49,7 @@
     <div class="form-group row">
       <label for="tags" class="col-sm-3 col-form-label">
         <translate>Topic</translate>
+        <span :title="$t('Show only issues of a specific theme.')">🛈</span>
       </label>
       <div class="col-sm-9">
         <select
@@ -68,12 +71,13 @@
         class="more_filters"
         @click.stop.prevent="extra_filter = false"
       >
-        <translate>Less filters</translate> <span>▲</span>
+        <translate>Less advanced filters</translate> <span>▲</span>
       </a>
       <div>
         <div class="form-group row">
           <label for="item" class="col-sm-3 col-form-label">
-            <translate>Country</translate>
+            <translate>Area</translate>
+            <span :title="$t('Show only issues computed on a specific OSM extract area. Not hierarchical.')">🛈</span>
           </label>
           <div class="col-sm-9">
             <select
@@ -161,7 +165,7 @@
       class="more_filters"
       @click.stop.prevent="extra_filter = true"
     >
-      <translate>More filters</translate> <span>▼</span>
+      <translate>More advanced filters</translate> <span>▼</span>
     </a>
   </div>
 </template>
