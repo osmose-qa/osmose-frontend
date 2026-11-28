@@ -48,8 +48,8 @@
             analyser
           </a>
           <a
-            v-if="elem.type == 'node'"
-            :href="`http://localhost:8111/load_object?objects=n${elem.id}`"
+            v-if="elem.type == 'node' || elem.type == 'way'"
+            :href="`http://localhost:8111/load_object?objects=${elem.type[0]}${elem.id}`"
             target="hiddenIframe"
             class="josm"
             :title="$t('Edit Object with {where}', { where: 'JOSM' })"
@@ -57,8 +57,8 @@
             josm</a
           >
           <a
-            v-if="elem.type == 'node'"
-            :href="main_website + `edit?editor=id&node=${elem.id}`"
+            v-if="elem.type == 'node' || elem.type == 'way'"
+            :href="main_website + `edit?editor=id&${elem.type}=${elem.id}`"
             target="_blank"
             class="id"
             :title="$t('Edit Object with {where}', { where: 'iD' })"
@@ -66,22 +66,13 @@
             iD</a
           >
           <a
-            v-if="elem.type == 'way'"
-            :href="`http://localhost:8111/load_object?objects=w${elem.id}`"
-            target="hiddenIframe"
-            class="josm"
-            :title="$t('Edit Object with {where}', { where: 'JOSM' })"
-          >
-            josm</a
-          >
-          <a
-            v-if="elem.type == 'way'"
-            :href="main_website + `edit?editor=id&way=${elem.id}`"
+            v-if="elem.type == 'node' || elem.type == 'way'"
+            :href="`https://level0.osmz.ru/?url=${elem.type[0]}${elem.id}`"
             target="_blank"
-            class="id"
-            :title="$t('Edit Object with {where}', { where: 'iD' })"
+            class="l0"
+            :title="$t('Edit Object with {where}', { where: 'Level0' })"
           >
-            iD</a
+            L0</a
           >
           <a
             v-if="elem.type == 'relation'"
@@ -100,6 +91,15 @@
             :title="$t('Edit Object with {where}', { where: 'iD' })"
           >
             iD</a
+          >
+          <a
+            v-if="elem.type == 'relation'"
+            :href="`https://level0.osmz.ru/?url=r${elem.id}!`"
+            target="_blank"
+            class="l0"
+            :title="$t('Edit Object with {where}', { where: 'Level0' })"
+          >
+            L0</a
           >
           <a
             href="#"

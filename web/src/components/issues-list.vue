@@ -109,25 +109,34 @@
                     target="_blank"
                     :href="`${main_website}${e.type_long}/${e.id}`"
                     >{{ e.type.toLocaleLowerCase() }}{{ e.id }}</a
-                  >&nbsp;<a
-                    v-if="e.type === 'R'"
-                    title="josm"
-                    :href="`http://localhost:8111/import?url=${remote_url_read}api/0.6/relation/${e.id}/full`"
-                    target="hiddenIframe"
-                    @click="onJosmRelation(res)"
                   >
-                    (j)
-                  </a>
-                  <a
-                    v-else
-                    title="josm"
-                    :href="`http://localhost:8111/load_object?objects=${e.type.toLocaleLowerCase()}${
-                      e.id
-                    }`"
-                    target="hiddenIframe"
-                  >
-                    (j)
-                  </a>
+                  <template v-if="e.type === 'R'">
+                    <a
+                      title="josm"
+                      :href="`http://localhost:8111/import?url=${remote_url_read}api/0.6/relation/${e.id}/full`"
+                      target="hiddenIframe"
+                      @click="onJosmRelation(res)"
+                    >
+                      josm
+                    </a>
+                    <a title="Level0" :href="`https://level0.osmz.ru/?url=r${e.id}!`" target="_blank">
+                      L0
+                    </a>
+                  </template>
+                  <template v-else>
+                    <a
+                      title="josm"
+                      :href="`http://localhost:8111/load_object?objects=${e.type.toLocaleLowerCase()}${
+                        e.id
+                      }`"
+                      target="hiddenIframe"
+                    >
+                      josm
+                    </a>
+                    <a title="Level0" :href="`https://level0.osmz.ru/?url=${e.type.toLocaleLowerCase()}${e.id}`" target="_blank">
+                      L0
+                    </a>
+                  </template>
                 </span>
               </td>
               <td v-else>
