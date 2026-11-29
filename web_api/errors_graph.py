@@ -112,7 +112,7 @@ WHERE
         )
     elif params.item and ("," in params.item or "x" in params.item):
         if params.item == "xxxx":
-            return "all"
+            return "All"
         else:
             return params.item
     elif params.item and params.classs and len(params.classs) == 1:
@@ -168,7 +168,7 @@ async def make_plt(db: Connection, params: Params, format: str) -> Union[str, by
     data = await get_data(db, params)
     text = await get_text(db, params)
     src = await get_src(db, params)
-    return plot(data, text + " - " + src, format)
+    return plot(data, ' -'.join(filter(lambda a: a, [text , src])), format)
 
 
 def plot(data, title: str, format: str) -> Union[str, bytes]:
