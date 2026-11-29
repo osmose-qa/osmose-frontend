@@ -157,7 +157,7 @@ def _build_param(
         params.append(classs)
         where.append(f"markers.class = ANY (${len(params)})")
 
-    if tilex and tiley and zoom:
+    if tilex is not None and tiley is not None and zoom is not None:
         minlon, minlat = tiles.tile2lonlat(tilex, tiley, zoom)
         maxlon, maxlat = tiles.tile2lonlat(tilex + 1, tiley + 1, zoom)
         bbox = [minlon, minlat, maxlon, maxlat]
