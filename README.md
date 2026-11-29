@@ -51,7 +51,7 @@ Python and TypeScript are with hot reload.
 
 If required, acces the database with
 ```bash
-docker compose exec -u postgres postgres psql
+docker compose exec -u postgres postgres psql osmose_frontend
 ```
 
 To upload data to Osmose Frontend see the Osmose Backend.
