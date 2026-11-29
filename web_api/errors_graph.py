@@ -165,6 +165,9 @@ def convIntsToStr(values: List[int]) -> str:
 
 
 async def make_plt(db: Connection, params: Params, format: str) -> Union[str, bytes]:
+    if params.bbox:
+        raise ValueError("bbox parameter is not supported for this endpoint")
+
     data = await get_data(db, params)
     text = await get_text(db, params)
     src = await get_src(db, params)
