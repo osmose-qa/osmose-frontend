@@ -443,9 +443,6 @@
           :remote_url_read="remote_url_read"
           :page_args="`status=${gen}&`"
         />
-        <a href="#" @click.stop.prevent="show_more()">
-          <translate>Show more issues</translate>
-        </a>
       </div>
     </div>
   </div>
@@ -637,12 +634,6 @@ export default VueParent.extend({
           document.head.appendChild(rss)
         }
       )
-    },
-
-    show_more(): void {
-      var query = Object.assign({}, this.$route.query)
-      query.limit = this.limit ? this.limit * 5 : 500
-      this.$router.push({ name: this.$route.name, query })
     },
 
     showMoreAnalyser(): void {

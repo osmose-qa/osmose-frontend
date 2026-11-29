@@ -209,6 +209,9 @@
         </template>
       </sorted-table>
       <iframe id="hiddenIframe" name="hiddenIframe"></iframe>
+      <a href="#" @click.stop.prevent="emitShowMore()">
+        <translate>Show more issues</translate>
+      </a>
     </div>
   </div>
 </template>
@@ -317,6 +320,19 @@ export default VueParent.extend({
           this.$emit('count', this.errors.length)
         }
       )
+    },
+
+    emitShowMore() {
+      const params = new URLSearchParams(this.query)
+      const limit = Number(params.get('limit'))
+      const nextLimit = limit ? limit * 5 : 500
+      this.$router.push({
+        name: this.$route.name,
+        query: {
+          ...this.$route.query,
+          limit: nextLimit,
+        },
+      })
     },
 
     sortable(issues: Issue[]): Issue[] {

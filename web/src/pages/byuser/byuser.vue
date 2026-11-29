@@ -145,7 +145,7 @@ export default VueParent.extend({
   },
 
   methods: {
-    api_url_path(format: string, query: string): string {
+    api_url_path(format?: string, query?: string): string {
       return `${this.website}/api/0.3/issues${format ? '.' + format : ''}?${
         this.query
       }&username=${this.username}${query ? '&' + query : ''}`
