@@ -450,12 +450,6 @@ body {
 .bold {
   font-weight: bold;
 }
-
-@media (max-width: 640px) and (hover: none) {
-  .josm {
-    display: none;
-  }
-}
 </style>
 
 <style scoped>

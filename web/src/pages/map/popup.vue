@@ -51,7 +51,6 @@
             v-if="elem.type == 'node' || elem.type == 'way'"
             :href="`http://localhost:8111/load_object?objects=${elem.type[0]}${elem.id}`"
             target="hiddenIframe"
-            class="josm"
             :title="$t('Edit Object with {where}', { where: 'JOSM' })"
           >
             josm</a
@@ -78,7 +77,6 @@
             v-if="elem.type == 'relation'"
             :href="`http://localhost:8111/import?url=${remote_url_read}api/0.6/${elem.type}/${elem.id}/full`"
             target="hiddenIframe"
-            class="josm"
             :title="$t('Edit Object with {where}', { where: 'JOSM' })"
           >
             josm</a
@@ -123,7 +121,6 @@
                   `/api/0.3/issue/${uuid}/fix/${fix.num}`
                 "
                 target="hiddenIframe"
-                class="josm"
                 :title="$t('Load the fix in {where}', { where: 'JOSM' })"
               >
                 fix-josm</a
@@ -183,7 +180,6 @@
                   `/api/0.3/issue/${uuid}/fix/${fix.num}`
                 "
                 target="hiddenIframe"
-                class="josm"
                 :title="$t('Add the new object in {where}', { where: 'JOSM' })"
               >
                 fix-josm</a
@@ -231,7 +227,6 @@
         <a
           :href="`http://localhost:8111/load_and_zoom?left=${minlon}&bottom=${minlat}&right=${maxlon}&top=${maxlat}`"
           target="hiddenIframe"
-          class="josm"
           :title="$t('Edit the area on {where}', { where: 'JOSM' })"
         >
           josm-area</a

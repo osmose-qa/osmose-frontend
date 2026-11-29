@@ -146,7 +146,6 @@
                       `/api/0.3/issue/${res.uuid}/fix/${num}`
                     "
                     target="hiddenIframe"
-                    class="josm"
                     :title="$t('Load the fix in {where}', { where: 'JOSM' })"
                   >
                     fix-josm</a
