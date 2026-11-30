@@ -11,7 +11,7 @@
     </thead>
     <tbody>
       <tr>
-        <td>source</td>
+        <td><translate>source</translate></td>
         <td>
           <router-link
             :to="`../issues/open?item=xxxx&amp;source=${marker.source_id}`"
@@ -21,7 +21,7 @@
         </td>
       </tr>
       <tr>
-        <td>item</td>
+        <td><translate>item</translate></td>
         <td>
           <router-link :to="`../issues/open?item=${marker.item}`">
             {{ marker.item }}
@@ -29,7 +29,7 @@
         </td>
       </tr>
       <tr>
-        <td>class</td>
+        <td><translate>class</translate></td>
         <td>
           <router-link
             :to="`../issues/open?item=${marker.item}&amp;class=${marker.class}`"
@@ -39,7 +39,7 @@
         </td>
       </tr>
       <tr>
-        <td>lat lon</td>
+        <td><translate>lat lon</translate></td>
         <td>
           <router-link
             :to="`../map/#item=${marker.item}&amp;zoom=17&amp;lat=${marker.lat}&amp;lon=${marker.lon}&amp;issue_uuid=${uuid}`"
@@ -49,47 +49,47 @@
         </td>
       </tr>
       <tr>
-        <td>title</td>
+        <td><translate>title</translate></td>
         <td>
           <show-dict :dict="marker.title"></show-dict>
         </td>
       </tr>
       <tr>
-        <td>subtitle</td>
+        <td><translate>subtitle</translate></td>
         <td>
           <show-dict :dict="marker.subtitle"></show-dict>
         </td>
       </tr>
       <tr>
-        <td>timestamp</td>
+        <td><translate>timestamp</translate></td>
         <td>{{ marker.timestamp }}</td>
       </tr>
       <tr v-if="marker.detail">
-        <td>detail</td>
+        <td><translate>detail</translate></td>
         <td>
           <show-dict :dict="marker.detail"></show-dict>
         </td>
       </tr>
       <tr v-if="marker.fix">
-        <td>fix</td>
+        <td><translate>fix</translate></td>
         <td>
           <show-dict :dict="marker.fix"></show-dict>
         </td>
       </tr>
       <tr v-if="marker.trap">
-        <td>trap</td>
+        <td><translate>trap</translate></td>
         <td>
           <show-dict :dict="marker.trap"></show-dict>
         </td>
       </tr>
       <tr v-if="marker.example">
-        <td>example</td>
+        <td><translate>example</translate></td>
         <td>
           <show-dict :dict="marker.example"></show-dict>
         </td>
       </tr>
       <tr v-if="marker.source_code">
-        <td>source code</td>
+        <td><translate>source code</translate></td>
         <td>
           <a :href="marker.source_code">
             {{ marker.source_code }}
@@ -97,7 +97,7 @@
         </td>
       </tr>
       <tr v-if="marker.resource">
-        <td>resource</td>
+        <td><translate>resource</translate></td>
         <td>
           <a :href="marker.resource">
             {{ marker.resource }}

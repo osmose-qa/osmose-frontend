@@ -22,11 +22,11 @@
             </thead>
             <tbody>
               <tr>
-                <td>elem_index</td>
+                <td><translate>elem_index</translate></td>
                 <td>{{ elem_index }}</td>
               </tr>
               <tr>
-                <td>type id</td>
+                <td><translate>type id</translate></td>
                 <td>
                   <a
                     target="_blank"
@@ -38,13 +38,13 @@
                 </td>
               </tr>
               <tr>
-                <td>tags</td>
+                <td><translate>tags</translate></td>
                 <td>
                   <show-tags :tags="element.tags"></show-tags>
                 </td>
               </tr>
               <tr v-if="element.username">
-                <td>username</td>
+                <td><translate>username</translate></td>
                 <td>
                   <a
                     target="_blank"
@@ -76,11 +76,11 @@
               </thead>
               <tbody>
                 <tr>
-                  <td>fix_index</td>
+                  <td><translate>fix_index</translate></td>
                   <td>{{ fix_index }}</td>
                 </tr>
                 <tr>
-                  <td>type id</td>
+                  <td><translate>type id</translate></td>
                   <td>
                     <a
                       target="_blank"
@@ -90,19 +90,19 @@
                   </td>
                 </tr>
                 <tr>
-                  <td>create</td>
+                  <td><translate>create</translate></td>
                   <td>
                     <show-tags :tags="fix.create"></show-tags>
                   </td>
                 </tr>
                 <tr>
-                  <td>modify</td>
+                  <td><translate>modify</translate></td>
                   <td>
                     <show-tags :tags="fix.modify"></show-tags>
                   </td>
                 </tr>
                 <tr>
-                  <td>delete</td>
+                  <td><translate>delete</translate></td>
                   <td>
                     <show-tags :tags="fix.delete"></show-tags>
                   </td>

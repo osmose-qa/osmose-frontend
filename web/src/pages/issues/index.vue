@@ -103,7 +103,7 @@
 
       <div class="form-inline col-sm-12 col-md-12">
         <form id="errors-list" method="get" action="">
-          <h1 v-if="full_filter">Class filters</h1>
+          <h1 v-if="full_filter"><translate>Class filters</translate></h1>
           <div class="form-row">
             <div class="form-group col-sm-3 col-md-3">
               <label for="item">
@@ -261,7 +261,7 @@
               </div>
             </div>
 
-            <h1>Issue filters</h1>
+            <h1><translate>Issue filters</translate></h1>
             <div class="form-row">
               <div class="form-group col-sm-3 col-md-3">
                 <label for="username">
