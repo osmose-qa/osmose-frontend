@@ -171,7 +171,7 @@ async def make_plt(db: Connection, params: Params, format: str) -> Union[str, by
     data = await get_data(db, params)
     text = await get_text(db, params)
     src = await get_src(db, params)
-    return plot(data, ' -'.join(filter(lambda a: a, [text , src])), format)
+    return plot(data, " - ".join(filter(lambda a: a, [text, src])), format)
 
 
 def plot(data, title: str, format: str) -> Union[str, bytes]:
