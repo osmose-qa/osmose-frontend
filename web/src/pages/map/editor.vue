@@ -22,7 +22,11 @@
     </div>
     <div v-else-if="status == 'editor'">
       <h1><translate>Tags Editor</translate></h1>
-      <form id="editor_form">
+      <form
+        id="editor_form"
+        @keydown.maj.enter.stop.prevent="validate(uuid)"
+        @keydown.esc.stop.prevent="cancel"
+      >
         <div
           v-for="[type_id, elem] in Object.entries(elems)"
           :key="`${elem.type}/${elem.id}`"
@@ -67,12 +71,14 @@
             type="button"
             class="btn btn-secondary"
             :value="$t('Cancel')"
+            :title="$t('Cancel (Esc)')"
             @click="cancel"
           />
           <input
             type="button"
             class="btn btn-primary"
             :value="$t('Done')"
+            :title="$t('Done (Maj+Enter)')"
             @click="validate(uuid)"
           />
         </div>

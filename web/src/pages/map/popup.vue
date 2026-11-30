@@ -239,7 +239,7 @@
               class="popup_help btn btn-info btn-sm"
               role="button"
               href="#"
-              :title="$t('Help')"
+              :title="$t('Help (F1)')"
               @click.stop.prevent="doc(item, classs)"
             >
               🛈 <translate>Help</translate>
@@ -250,10 +250,8 @@
               href="#"
               target="hiddenIframe"
               :title="
-                $t('false positive') +
-                ' - ' +
                 $t(
-                  'Report the issue as improper, if it is not an issue according to you. The issue will not be displayed to anyone anymore.'
+                  'False Positive (Maj+Backspace) - Report the issue as improper, if it is not an issue according to you. The issue will not be displayed to anyone anymore.'
                 )
               "
               @click="setFalsePositive(uuid)"
@@ -266,10 +264,8 @@
               href="#"
               target="hiddenIframe"
               :title="
-                $t('corrected') +
-                ' - ' +
                 $t(
-                  'After fixing the issue in the OSM data, mark it as done. It will also disappear automatically on the next check.'
+                  'Corrected (Maj+Enter) - After fixing the issue in the OSM data, mark it as done. It will also disappear automatically on the next check.'
                 )
               "
               @click="setDone(uuid)"

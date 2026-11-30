@@ -240,6 +240,11 @@ export default VueParent.extend({
 
   mounted(): void {
     this.setData()
+    window.addEventListener('keydown', this.handleGlobalKeydown)
+  },
+
+  beforeUnmount(): void {
+    window.removeEventListener('keydown', this.handleGlobalKeydown)
   },
 
   watch: {
@@ -287,6 +292,61 @@ That may not be your case, but note that Osmose-QA is not intended to be used fo
   },
 
   methods: {
+    isEditableTarget(target: EventTarget | null): boolean {
+      if (!(target instanceof HTMLElement)) {
+        return false
+      }
+
+      const tagName = target.tagName
+      if (
+        tagName === 'INPUT' ||
+        tagName === 'TEXTAREA' ||
+        tagName === 'SELECT'
+      ) {
+        return true
+      }
+
+      return target.isContentEditable
+    },
+
+    handleGlobalKeydown(event: KeyboardEvent): void {
+      if (this.isEditableTarget(event.target)) {
+        return
+      }
+
+      const popup = this.$refs.popup as any
+      if (!popup || !this.issueUuid) {
+        return
+      }
+
+      if (event.key === 'Escape') {
+        event.preventDefault()
+        popup._closePopup()
+        return
+      }
+
+      if (event.shiftKey && event.key === 'Enter') {
+        event.preventDefault()
+        popup.setDone(this.issueUuid)
+        return
+      }
+
+      if (event.shiftKey && event.key === 'Backspace') {
+        event.preventDefault()
+        popup.setFalsePositive(this.issueUuid)
+        return
+      }
+
+      if (event.key === 'F1') {
+        event.preventDefault()
+        if (this.$refs.doc.isShow()) {
+          this.$refs.doc.hide()
+        } else {
+          popup.doc(popup.item, popup.classs)
+        }
+      }
+    },
+
     getUrlVars(): { [key: string]: string } {
       const vars = {}
       let hash: string[]
