@@ -30,6 +30,13 @@
                   {{ expanded === index ? '▲' : '▼' }}
                 </a>
                 {{ object.type }} {{ object.id }}
+                <a
+                  href="#"
+                  class="object-remove"
+                  @click.stop.prevent="remove(index)"
+                >
+                  ×
+                </a>
               </div>
               <template v-if="expanded === index">
                 <div v-for="tag in object.allTags" :key="tag.key">
@@ -96,7 +103,12 @@
           >
             <translate>Cancel</translate>
           </button>
-          <button type="button" class="btn btn-primary" @click="save()">
+          <button
+            type="button"
+            class="btn btn-primary"
+            :disabled="objects.length === 0"
+            @click="save()"
+          >
             <translate>Save</translate>
           </button>
         </div>
@@ -224,6 +236,15 @@ export default Vue.extend({
       this.expanded = this.expanded === index ? null : index
     },
 
+    remove(index: number): void {
+      this.$emit('remove', index)
+      if (this.expanded === index) {
+        this.expanded = null
+      } else if (this.expanded !== null && this.expanded > index) {
+        this.expanded -= 1
+      }
+    },
+
     save() {
       this.status = 'upload'
       fetch(API_URL + '/en/editor/save', {
@@ -267,5 +288,14 @@ export default Vue.extend({
   max-height: 10rem;
   overflow-y: auto;
   border: solid 1px gray;
+}
+
+.object-remove {
+  display: inline-block;
+  width: 5%;
+  text-decoration: none;
+  text-align: center;
+  border-radius: 50%;
+  background: #fbb;
 }
 </style>

@@ -88,6 +88,7 @@
     <div v-else-if="status == 'saving'">
       <editor-modal
         :edition_stack="edition_stack"
+        @remove="remove_object"
         @cancel="cancel"
         @saved="saved"
       />
@@ -322,6 +323,10 @@ export default Vue.extend({
             : 'same'
         })
       })
+    },
+
+    remove_object(index: number): void {
+      this.$emit('edition', this.edition_stack.filter((_, i) => i !== index))
     },
 
     delete_tag(type_id: string, key: string): void {
