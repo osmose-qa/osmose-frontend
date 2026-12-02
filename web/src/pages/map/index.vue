@@ -145,7 +145,7 @@ import OsmObject from './osm-object.vue'
 import Popup from './popup.vue'
 import SidePannel from './side-pannel.vue'
 import Top from './top.vue'
-import { ItemState, LanguagesName, Category } from '../../types'
+import { ItemState, LanguagesName, Category, Elem } from '../../types'
 import VueParent from '../Parent.vue'
 
 interface MapState {
@@ -174,7 +174,7 @@ export default VueParent.extend({
     editor: string[]
     doc: string[]
     closed_marker_count: number
-    editionStack: string[]
+    editionStack: Elem[]
     docWasOpen: boolean
   } {
     return {

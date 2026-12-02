@@ -119,7 +119,7 @@ export default Vue.extend({
       required: true,
     },
     edition_stack: {
-      type: Array as PropType<string[]>,
+      type: Array as PropType<Elem[]>,
       required: true,
     },
   },

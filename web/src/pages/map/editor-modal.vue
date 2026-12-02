@@ -5,7 +5,7 @@
       <form id="editor_save_form">
         <div class="form-group">
           <label for="editor-modify-count">
-            <translate>Objects edited</translate>
+            <translate>Number of objects</translate>
           </label>
           <input
             id="editor-modify-count"
@@ -14,6 +14,39 @@
             class="form-control-plaintext"
             :value="edition_stack.length"
           />
+        </div>
+        <div>
+          <label for="editor-modify-count">
+            <translate>Objects edited</translate>
+          </label>
+          <ol v-if="objects.length" class="object-list">
+            <li
+              v-for="(object, index) in objects"
+              :key="index"
+              class="object-line"
+            >
+              <div>
+                <a @click="toggle(index)" href="javascript:void(0)">
+                  {{ expanded === index ? '▲' : '▼' }}
+                </a>
+                {{ object.type }} {{ object.id }}
+              </div>
+              <template v-if="expanded === index">
+                <div v-for="tag in object.allTags" :key="tag.key">
+                  <b>{{ tag.key }}</b> = {{ tag.value }}
+                </div>
+              </template>
+              <template v-else>
+                <span
+                  v-for="tag in object.tags"
+                  :key="tag.key"
+                >
+                  {{ tag.key }}={{ tag.value }}
+                </span>
+                <span v-if="object.name">name={{object.name}}</span>
+              </template>
+            </li>
+          </ol>
         </div>
         <div class="form-group">
           <label for="comment">
@@ -93,10 +126,55 @@
 <script lang="ts">
 import Vue, { PropType } from 'vue'
 
+import { Elem } from '../../types'
+
+const OBJECT_KEYS = [
+  'aerialway',
+  'aeroway',
+  'amenity',
+  'barrier',
+  'boundary',
+  'craft',
+  'emergency',
+  'geological',
+  'healthcare',
+  'highway',
+  'historic',
+  'landuse',
+  'leisure',
+  'man_made',
+  'military',
+  'natural',
+  'office',
+  'place',
+  'power',
+  'public_transport',
+  'railway',
+  'route',
+  'shop',
+  'telecom',
+  'tourism',
+  'water',
+  'waterway',
+]
+
+interface DisplayTag {
+  key: string
+  value: string
+}
+
+interface DisplayObject {
+  type: string
+  id: string
+  name: string
+  tags: DisplayTag[]
+  allTags: DisplayTag[]
+}
+
 export default Vue.extend({
   props: {
     edition_stack: {
-      type: Array as PropType<string[]>,
+      type: Array as PropType<Elem[]>,
       required: true,
     },
   },
@@ -108,6 +186,7 @@ export default Vue.extend({
     reuse_changeset: boolean
     status: 'upload' | 'save' | 'error'
     error?: string
+    expanded: number | null
   } {
     return {
       comment: this.$t('Fixed with Osmose'),
@@ -116,10 +195,35 @@ export default Vue.extend({
       reuse_changeset: true,
       status: 'save',
       error: null,
+      expanded: null,
     }
   },
 
+  computed: {
+    objects(): DisplayObject[] {
+      return this.edition_stack.map((elem) => {
+        const tags = elem.tags as unknown as { [key: string]: string }
+        return {
+          type: elem.type,
+          id: elem.id,
+          name: tags.name || '',
+          tags: Object.entries(tags)
+            .filter(([key]) => OBJECT_KEYS.includes(key))
+            .map(([key, value]) => ({ key, value })),
+          allTags: Object.entries(tags).map(([key, value]) => ({
+            key,
+            value,
+          })),
+        }
+      })
+    },
+  },
+
   methods: {
+    toggle(index: number): void {
+      this.expanded = this.expanded === index ? null : index
+    },
+
     save() {
       this.status = 'upload'
       fetch(API_URL + '/en/editor/save', {
@@ -157,5 +261,11 @@ export default Vue.extend({
 <style scoped>
 #buttons {
   float: right;
+}
+
+.object-list {
+  max-height: 10rem;
+  overflow-y: auto;
+  border: solid 1px gray;
 }
 </style>
