@@ -24,7 +24,7 @@
       <h1><translate>Tags Editor</translate></h1>
       <form
         id="editor_form"
-        @keydown.maj.enter.stop.prevent="validate(uuid)"
+        @keydown.shift.enter.stop.prevent="validate(uuid)"
         @keydown.esc.stop.prevent="cancel"
       >
         <div
