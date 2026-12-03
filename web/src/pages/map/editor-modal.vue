@@ -138,7 +138,7 @@
 <script lang="ts">
 import Vue, { PropType } from 'vue'
 
-import { Elem } from '../../types'
+import { EditedElem } from '../../types'
 
 const OBJECT_KEYS = [
   'aerialway',
@@ -186,7 +186,7 @@ interface DisplayObject {
 export default Vue.extend({
   props: {
     edition_stack: {
-      type: Array as PropType<Elem[]>,
+      type: Array as PropType<EditedElem[]>,
       required: true,
     },
   },
@@ -214,7 +214,7 @@ export default Vue.extend({
   computed: {
     objects(): DisplayObject[] {
       return this.edition_stack.map((elem) => {
-        const tags = elem.tags as unknown as { [key: string]: string }
+        const tags = elem.tags
         return {
           type: elem.type,
           id: elem.id,

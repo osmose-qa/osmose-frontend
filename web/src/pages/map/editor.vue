@@ -101,7 +101,7 @@ import Vue, { PropType } from 'vue'
 
 import EditorModal from './editor-modal.vue'
 import EditorTag from './editor-tag.vue'
-import { Elem } from '../../types'
+import { Elem, EditedElem } from '../../types'
 
 type FixTagAction = 'add' | 'mod' | 'del'
 
@@ -120,7 +120,7 @@ export default Vue.extend({
       required: true,
     },
     edition_stack: {
-      type: Array as PropType<Elem[]>,
+      type: Array as PropType<EditedElem[]>,
       required: true,
     },
   },

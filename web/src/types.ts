@@ -14,6 +14,14 @@ export interface Elem {
   tags: Tag[]
 }
 
+export interface EditedElem {
+  type: 'node' | 'way' | 'relation' | 'info'
+  id: string
+  version: number
+  tags: { [key: string]: string }
+  base_tags: { [key: string]: string }
+}
+
 export interface Fix {
   type: string
   id: string
