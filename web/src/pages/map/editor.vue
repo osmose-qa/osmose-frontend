@@ -206,8 +206,9 @@ export default Vue.extend({
         ([type_id, elem]: [string, Elem]) => {
           const changed = elem.tags.some(
             (tag) =>
+              tag.key != '' &&
               ['mod', 'add'].indexOf(this.elems_action[type_id][tag.key]) >= 0
-          )
+          ) || this.elems_deleted[type_id].length > 0
           if (changed) {
             elem.tags = Object.fromEntries(
               elem.tags
