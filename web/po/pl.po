@@ -24,8 +24,8 @@ msgstr ""
 "Project-Id-Version: Osmose\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2014-03-18 22:25+0100\n"
-"PO-Revision-Date: 2026-09-23 14:58+0000\n"
-"Last-Translator: Lukas <ox86udoo@duck.com>\n"
+"PO-Revision-Date: 2026-12-20 12:29+0000\n"
+"Last-Translator: maro21 <maro-21@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Polish <https://hosted.weblate.org/projects/osmose/frontend/"
 "pl/>\n"
 "Language: pl\n"
@@ -35,7 +35,7 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n==1 ? 0 : (n%10>=2 && n%10<=4) && "
 "(n%100<12 || n%100>14) ? 1 : n!=1 && (n%10>=0 && n%10<=1) || (n%10>=5 && "
 "n%10<=9) || (n%100>=12 && n%100<=14) ? 2 : 3);\n"
-"X-Generator: Weblate 2026.10.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: ../src/pages/issues/index.vue:23 ../src/pages/issues/index.vue
 msgid "False positives"
@@ -214,7 +214,7 @@ msgstr "data"
 
 #: ../src/pages/index.vue:11
 msgid "Help on OSM wiki"
-msgstr "Pomoc na wiki OSM"
+msgstr "Pomoc na OSM Wiki"
 
 #: ../src/pages/index.vue:20
 msgid "False positives list"
@@ -471,7 +471,7 @@ msgstr "oneway"
 
 #: ../../tools/database/items_menu.txt:36
 msgid "parent tag"
-msgstr "tag rodzica"
+msgstr "nadrzędny tag"
 
 #: ../../tools/database/items_menu.txt:37
 msgid "street numbers"
@@ -1487,7 +1487,7 @@ msgstr ""
 
 #: ../../tools/database/items_menu.txt:151
 msgid "fire hydrant"
-msgstr "hydrant pożarowy"
+msgstr "hydrant [FR]"
 
 #: ../../tools/database/items_menu.txt:152
 msgid "fire hydrant, could be integrated"
@@ -1594,7 +1594,7 @@ msgstr "Liczba znalezionych problemów: ponad {count}"
 
 #: ../src/pages/byuser/byuser.vue
 msgid "Statistics for user {user}"
-msgstr "Statystyki użytkownika {users}"
+msgstr "Statystyki użytkownika {user}"
 
 #: ../src/pages/byuser/byuser.vue:45
 msgid ""
@@ -1654,43 +1654,43 @@ msgstr "wolontariusze"
 
 #: ../../tools/database/items_menu.txt:113
 msgid "post office, ref not integrated"
-msgstr "poczta, nr ref. nie zintegrowany"
+msgstr "poczta, nr ref niezintegrowany"
 
 #: ../../tools/database/items_menu.txt:114
 msgid "post box, ref not integrated"
-msgstr "skrzynka pocztowa, nr ref. nie zintegrowany"
+msgstr "skrzynka pocztowa, nr ref niezintegrowany"
 
 #: ../../tools/database/items_menu.txt:116
 msgid "school, ref not integrated"
-msgstr "szkoła, ref nie jest zintegrowany"
+msgstr "szkoła, ref niezintegrowany"
 
 #: ../../tools/database/items_menu.txt:123
 msgid "transport sharing, ref not integrated"
-msgstr "wypożyczalnia pojazdów, ref nie jest zintegrowany"
+msgstr "wypożyczalnia pojazdów, ref niezintegrowany"
 
 #: ../../tools/database/items_menu.txt:124
 msgid "pharmacy, ref not integrated"
-msgstr "apteka, ref nie jest zintegrowany"
+msgstr "apteka, ref niezintegrowany"
 
 #: ../../tools/database/items_menu.txt:125
 msgid "postal code, ref not integrated"
-msgstr "kod pocztowy, ref nie jest zintegrowany"
+msgstr "kod pocztowy, ref niezintegrowany"
 
 #: ../../tools/database/items_menu.txt:127
 msgid "power substation, ref not integrated"
-msgstr "podstacja elektryczna, ref nie jest zintegrowany"
+msgstr "podstacja elektryczna, ref niezintegrowany"
 
 #: ../../tools/database/items_menu.txt:128
 msgid "hospital, ref not integrated"
-msgstr "szpital, ref nie jest zintegrowany"
+msgstr "szpital, ref niezintegrowany"
 
 #: ../../tools/database/items_menu.txt:129
 msgid "social facility, ref not integrated"
-msgstr "ośrodek pomocy społecznej, ref nie jest zintegrowany"
+msgstr "ośrodek pomocy społecznej, ref niezintegrowany"
 
 #: ../../tools/database/items_menu.txt:130
 msgid "medical lab, ref not integrated"
-msgstr "laboratorium medyczne, ref nie jest zintegrowany"
+msgstr "laboratorium medyczne, ref niezintegrowany"
 
 #: ../../tools/database/items_menu.txt:131
 msgid "gas station, ref not integrated"
@@ -1801,15 +1801,15 @@ msgstr "Znacznik"
 
 #: ../../tools/database/items_menu.txt:172
 msgid "toilets, could be integrated"
-msgstr "toalety, może być zintegrowane"
+msgstr "toalety, mogą być zintegrowane"
 
 #: ../../tools/database/items_menu.txt:173
 msgid "toilets, need update"
-msgstr "toalety, potrzeba aktualizacja"
+msgstr "toalety, potrzebna aktualizacja"
 
 #: ../../tools/database/items_menu.txt:227
 msgid "natural"
-msgstr "naturalny"
+msgstr "obiekty naturalne"
 
 #: ../src/pages/map/items.vue:5
 msgid "Zoom in to see issues."
@@ -1877,7 +1877,7 @@ msgstr ""
 
 #: ../../tools/database/items_menu.txt:31
 msgid "building landuse"
-msgstr "obszar budynków"
+msgstr "budynek i landuse"
 
 #: ../../tools/database/items_menu.txt:165
 msgid "cycle parking, need update"
@@ -1901,11 +1901,11 @@ msgstr "specyficzne dla Francji"
 
 #: ../../tools/database/items_menu.txt:247
 msgid "specific Netherlands"
-msgstr "specyficzne dla Niderlandów"
+msgstr "specyficzne dla Holandii"
 
 #: ../src/pages/map/top.vue:360
 msgid "Number of closed makers in this session"
-msgstr ""
+msgstr "Liczba zamkniętych błędów w tej sesji"
 
 #: ../src/pages/map/index.vue
 msgid ""
@@ -1914,7 +1914,7 @@ msgid ""
 "changeset."
 msgstr ""
 "Wprowadziłeś dużą liczbę zmian w edytorze tagów. Zastanów się nad zapisaniem "
-"zmian. Możesz je zapisać wielokrotnie, zachowując ten sam zestaw zmian."
+"zmian. Możesz je zapisywać wielokrotnie, zachowując ten sam zestaw zmian."
 
 #: ../src/pages/map/index.vue
 msgid ""
@@ -1926,6 +1926,15 @@ msgid ""
 "- https://wiki.openstreetmap.org/wiki/"
 "What%27s_the_problem_with_mechanical_edits%3F"
 msgstr ""
+"Wprowadziłeś bardzo dużo poprawek. To świetnie!!\n"
+"\n"
+"Być może nie dotyczy to właśnie ciebie, ale pamiętaj, że Osmose-QA nie jest "
+"przeznaczone do mechanicznych edycji. Więcej informacji na ten temat "
+"znajdziesz pod:\n"
+"– https://wiki.openstreetmap.org/wiki/"
+"Pl:Kodeks_post%C4%99powania_automatyzowanych_edycji\n"
+"– https://wiki.openstreetmap.org/wiki/"
+"Pl:Co_jest_nie_tak_z_mechanicznymi_edycjami%3F"
 
 #: ../src/pages/translation.vue:21
 msgid "Translation is done on {Weblate}"
@@ -1936,38 +1945,31 @@ msgid "You can create a new language directly on {Weblate}."
 msgstr "Nowy język można dodać bezpośrednio na {Weblate}."
 
 #: ../src/pages/map/doc.vue:26
-#, fuzzy
-#| msgid ""
-#| "In no case Osmose-QA should provide you the absolute right way to map, "
-#| "always keep a critical eye."
 msgid ""
 "In no case does Osmose-QA tell you the absolute right way to map. Always "
 "keep a critical eye."
 msgstr ""
-"Osmose tylko podpowiada, gdzie mogą występować błędy. Nie poprawiaj mapy pod "
-"to narzędzie, a tylko błędy, które rozumiesz i wiesz jak poprawić."
+"Osmose w żadnym wypadku nie wskazuje jedynego słusznego sposobu tagowania, a "
+"tylko podpowiada, gdzie mogą występować błędy. Nie poprawiaj mapy pod to "
+"narzędzie, a tylko błędy, które rozumiesz i wiesz jak poprawić."
 
 #: ../src/pages/map/top.vue:261 ../src/pages/map/top.vue:262
 msgid "Median latency of issues from original OSM data."
 msgstr ""
+"Mediana opóźnienia wystąpienia problemów na podstawie oryginalnych danych "
+"OSM."
 
 #: ../../tools/database/categories_menu.txt:1
-#, fuzzy
-#| msgid "building shape"
 msgid "Building"
-msgstr "kształt budynku"
+msgstr "Budynki"
 
 #: ../src/pages/map/popup.vue:153
-#, fuzzy
-#| msgid "information on issue"
 msgid "Not an issue"
-msgstr "informacja o błędzie"
+msgstr "To nie błąd"
 
 #: ../src/pages/map/popup.vue:18
-#, fuzzy
-#| msgid "Issue reported on:"
 msgid "Reported on"
-msgstr "Problem wykryto:"
+msgstr "Problem wykryto"
 
 #~ msgid "out of boundary"
 #~ msgstr "poza granicą"
