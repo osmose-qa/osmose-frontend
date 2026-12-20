@@ -41,7 +41,7 @@
         <ul class="submenu">
           <li>
             <a :href="`../issues/open?${params}`" target="_blank">
-              <translate>Html list</translate>
+              <translate>HTML list</translate>
             </a>
           </li>
           <li>
@@ -191,7 +191,7 @@
         </a>
       </li>
       <li id="closed_marker_count" v-if="closed_marker_count">
-        <span :title="$t('Number of closed makers in this session')">✔ {{ closed_marker_count }}</span>
+        <span :title="$t('Number of closed issues in this session')">✔ {{ closed_marker_count }}</span>
       </li>
       <editor-menu
         :object_count="object_count"

@@ -276,7 +276,7 @@ export default VueParent.extend({
 
     closed_marker_count(): void {
       if (this.closed_marker_count == 100) {
-        alert(this.$t(`You have made a large number of corrections. That great!
+        alert(this.$t(`You have made a large number of corrections. That's great!
 
 That may not be your case, but note that Osmose-QA is not intended to be used for Mechanical Editing. Take a look about that at:
 - https://wiki.openstreetmap.org/wiki/Automated_edits
