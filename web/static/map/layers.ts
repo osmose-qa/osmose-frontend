@@ -26,7 +26,7 @@ export const mapBases: Record<string, SourceSpecification> = {
       maxzoom: 19,
     }
   ),
-  'ÖPNV Karte': tileSource('http://tile.memomaps.de/tilegen/{z}/{x}/{y}.png', {
+  'ÖPNV Karte': tileSource('https://tile.memomaps.de/tilegen/{z}/{x}/{y}.png', {
     maxzoom: 17,
   }),
   'White background': tileSource('https://tile.openstreetmap.org/3/4/7.png'),
@@ -56,10 +56,10 @@ export const mapBases: Record<string, SourceSpecification> = {
     }
   ),
   // OpenGeoFiction
-  // 'Standard': tileSource('http://opengeofiction.net/osm_tiles/{z}/{x}/{y}.png', {attribution: osmAttribution}),
-  // 'TopoMap': tileSource('http://opengeofiction.net/tiles-topo/{z}/{x}/{y}.png', {attribution: osmAttribution}),
-  // 'histor': tileSource('http://opengeofiction.net/tiles-histor/{z}/{x}/{y}.png', {attribution: osmAttribution}),
-  // 'Roantra': tileSource('http://opengeofiction.net/planet/Roantra/{z}/{x}/{y}.png', {attribution: osmAttribution}),
+  // 'Standard': tileSource('https://opengeofiction.net/osm_tiles/{z}/{x}/{y}.png', {attribution: osmAttribution}),
+  // 'TopoMap': tileSource('https://opengeofiction.net/tiles-topo/{z}/{x}/{y}.png', {attribution: osmAttribution}),
+  // 'histor': tileSource('https://opengeofiction.net/tiles-histor/{z}/{x}/{y}.png', {attribution: osmAttribution}),
+  // 'Roantra': tileSource('https://opengeofiction.net/planet/Roantra/{z}/{x}/{y}.png', {attribution: osmAttribution}),
 }
 
 const urlOsmFr = (layer) =>

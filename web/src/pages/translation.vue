@@ -54,7 +54,7 @@
     <h3><translate>Wiki pages</translate></h3>
     <ul>
       <li>
-        <a :href="$t('http://wiki.openstreetmap.org/wiki/Osmose')">
+        <a :href="$t('https://wiki.openstreetmap.org/wiki/Osmose')">
           <translate>Osmose QA main page</translate>
         </a>
       </li>

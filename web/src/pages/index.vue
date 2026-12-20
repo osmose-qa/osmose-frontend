@@ -8,7 +8,7 @@
         </router-link>
       </li>
       <li>
-        <a :href="$t('http://wiki.openstreetmap.org/wiki/Osmose')">
+        <a :href="$t('https://wiki.openstreetmap.org/wiki/Osmose')">
           <translate>Help on OSM wiki</translate>
         </a>
       </li>

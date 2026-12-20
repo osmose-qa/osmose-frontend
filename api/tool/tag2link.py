@@ -44,7 +44,7 @@ if __name__ == "__main__":
 
     print(t2l.addLinks({"oneway": "yes"}))
     print(t2l.addLinks({"url": "plop.com"}))
-    print(t2l.addLinks({"url": "http://plop.com"}))
+    print(t2l.addLinks({"url": "https://plop.com"}))
     print(t2l.addLinks({"ref:UAI": "123"}))
     print(
         t2l.addLinks(
@@ -64,4 +64,4 @@ if __name__ == "__main__":
     print(t2l.addLinks({"wikipedia:fr": "toto"}))
     print(t2l.addLinks({"wikipedia": "fr:toto"}))
     print(t2l.addLinks({"wikipedia": "toto"}))
-    print(t2l.addLinks({"source": "source", "source:url": "http://example.com"}))
+    print(t2l.addLinks({"source": "source", "source:url": "https://example.com"}))

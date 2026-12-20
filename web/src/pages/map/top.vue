@@ -104,7 +104,7 @@
             </router-link>
           </li>
           <li>
-            <a href="http://wiki.openstreetmap.org/wiki/Osmose">
+            <a href="https://wiki.openstreetmap.org/wiki/Osmose">
               <translate>Help on wiki</translate>
             </a>
           </li>

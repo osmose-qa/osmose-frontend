@@ -1,6 +1,6 @@
 # Frontend part of Osmose-QA tool
 
-This is the part of [Osmose-QA](http://osmose.openstreetmap.fr) that shows issues on a map. It includes a database of issues, an API and a web part.
+This is the part of [Osmose-QA](https://osmose.openstreetmap.fr) that shows issues on a map. It includes a database of issues, an API and a web part.
 
 Tha part that check the OpenStreetMap data is on the [Osmose Backend](https://github.com/osmose-qa/osmose-backend/) project.
 

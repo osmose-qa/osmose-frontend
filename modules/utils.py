@@ -13,7 +13,7 @@ from . import OsmSax
 languages_name: Dict[str, Dict[Literal["name", "direction"], str]] = OrderedDict()
 languages_name["en"] = {"name": "English"}
 
-# language names from http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes
+# language names from https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes
 # _direction_rtl = ['fa', 'ar', 'he', 'ff', 'yi', 'ur', 'rgh', 'man', 'syc', 'mid', 'dv']
 languages_name["ar"] = {"name": "اَلْعَرَبِيَّةُ", "direction": "rtl"}
 languages_name["ca"] = {"name": "Català"}
@@ -73,11 +73,11 @@ remote_url_read = "https://www.openstreetmap.org/"
 remote_url_write = "https://www.openstreetmap.org/"
 
 # main_project      = "OpenGeoFiction"
-# main_website      = "http://opengeofiction.net/"
-# remote_url        = "http://opengeofiction.net/"
-# remote_url_read   = "http://opengeofiction.net/"
-# remote_url_write  = "http://opengeofiction.net/"
-# main_website      = "http://opengeofiction.net/"
+# main_website      = "https://opengeofiction.net/"
+# remote_url        = "https://opengeofiction.net/"
+# remote_url_read   = "https://opengeofiction.net/"
+# remote_url_write  = "https://opengeofiction.net/"
+# main_website      = "https://opengeofiction.net/"
 
 username = pwd.getpwuid(os.getuid())[0]
 dir_results = "/data/work/%s/results" % (username)

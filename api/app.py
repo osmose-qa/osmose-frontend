@@ -42,9 +42,9 @@ But not all parameter have effect on every endpoints.
     Restriction area. |
 | item | 1000,1010,1020,2xxx | All | \
     Returned items list, a number followed by "xxx" for complete category. \
-    See the list at http://osmose.openstreetmap.fr/api/0.3/items |
+    See the list at https://osmose.openstreetmap.fr/api/0.3/items |
 | source | integer | | \
-    Number of the source, see the source list at http://osmose.openstreetmap.fr/fr/control/update |
+    Number of the source, see the source list at https://osmose.openstreetmap.fr/fr/control/update |
 | class | integer | | \
     Classes of item, one or many classes separated with commas, a class is a sub part of an item. \
     Make sense only with a unique item. |
@@ -58,7 +58,7 @@ But not all parameter have effect on every endpoints.
     Returned issues, 500 max. |
 | country | | | \
     Issues for an area. The wildcard "*" is allowed as part of the parameter, eg "france*" for all regions at once. \
-    See the list at http://osmose.openstreetmap.fr/api/0.3/countries |
+    See the list at https://osmose.openstreetmap.fr/api/0.3/countries |
 | useDevItem | true, false, all | false | \
     Returns issues only for items that are not active, not active are dev or buggy items. |
 | status | open, done, false | open | \
@@ -70,7 +70,7 @@ But not all parameter have effect on every endpoints.
 | tags | t1,t2,t3 | | \
     Filter issues on that tags list via their items. \
     Tags are topic of analysis, not OSM tags. \
-    The list of tags http://osmose.openstreetmap.fr/api/0.3/tags |
+    The list of tags https://osmose.openstreetmap.fr/api/0.3/tags |
 | fixables | online or josm | | \
     Returns issues with proposed correction usable with the Osmose online editor or with JOSM. |
 
