@@ -18,8 +18,9 @@ msgstr ""
 "Project-Id-Version: Osmose\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2014-03-18 22:25+0100\n"
-"PO-Revision-Date: 2026-09-23 14:58+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-21 12:52+0000\n"
+"Last-Translator: Frédéric Rodrigo <frodrigo@users.noreply.hosted.weblate.org>"
+"\n"
 "Language-Team: Romanian <https://hosted.weblate.org/projects/osmose/frontend/"
 "ro/>\n"
 "Language: ro\n"
@@ -28,7 +29,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
 "20)) ? 1 : 2;\n"
-"X-Generator: Weblate 2026.10.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: ../src/pages/issues/index.vue:23 ../src/pages/issues/index.vue
 msgid "False positives"
@@ -49,7 +50,7 @@ msgstr "Ajutor pe wiki"
 
 #: ../src/pages/index.vue:28 ../src/pages/translation.vue:123
 msgid "http://wiki.openstreetmap.org/wiki/Osmose"
-msgstr "http://wiki.openstreetmap.org/wiki/Osmose"
+msgstr "https://wiki.openstreetmap.org/wiki/Osmose"
 
 #: ../src/pages/map/top.vue:93
 msgid "Copyright"
@@ -2023,16 +2024,12 @@ msgid "Help (F1)"
 msgstr "Ajutor"
 
 #: ../src/pages/map/top.vue:36
-#, fuzzy
-#| msgid "Html list"
 msgid "HTML list"
 msgstr "Listă html"
 
 #: ../src/pages/index.vue:28 ../src/pages/translation.vue:123
-#, fuzzy
-#| msgid "http://wiki.openstreetmap.org/wiki/Osmose"
 msgid "https://wiki.openstreetmap.org/wiki/Osmose"
-msgstr "http://wiki.openstreetmap.org/wiki/Osmose"
+msgstr "https://wiki.openstreetmap.org/wiki/Osmose"
 
 #: ../src/pages/issues/index.vue:174
 #, fuzzy
