@@ -159,7 +159,6 @@ msgstr ""
 msgid "Map"
 msgstr ""
 
-#. #-#-#-#-#  osmose-frontend.pot.nofiles (PACKAGE VERSION)  #-#-#-#-#
 #. TRANSLATORS: 'Set' is used to choose a specific country/item on /errors
 #: ../src/pages/issues/index.vue:395
 msgid "Set"
@@ -1879,10 +1878,182 @@ msgstr ""
 msgid "Building"
 msgstr ""
 
-#: ../src/pages/map/popup.vue:153
+#: ../src/pages/map/popup.vue:153 ../src/pages/map/popup.vue:151
 msgid "Not an issue"
 msgstr ""
 
 #: ../src/pages/map/popup.vue:18
 msgid "Reported on"
+msgstr ""
+
+#: ../src/pages/map/items-filters.vue:65 ../src/pages/map/items-filters.vue:7
+msgid "Area"
+msgstr ""
+
+#: ../src/pages/map/editor.vue:132
+msgid "Cancel (Esc)"
+msgstr ""
+
+#: ../src/components/marker-details.vue:26
+msgid "class"
+msgstr ""
+
+#: ../src/pages/issues/index.vue:64
+msgid "Class filters"
+msgstr ""
+
+#: ../src/pages/map/popup.vue:421
+msgid ""
+"Corrected (Maj+Enter) - After fixing the issue in the OSM data, mark it as "
+"done. It will also disappear automatically on the next check."
+msgstr ""
+
+#: ../src/pages/issue/index.vue:74 ../src/pages/issue/index.vue:24
+msgid "create"
+msgstr ""
+
+#: ../src/pages/issue/index.vue:86 ../src/pages/issue/index.vue:36
+msgid "delete"
+msgstr ""
+
+#: ../src/components/marker-details.vue:58
+msgid "detail"
+msgstr ""
+
+#: ../src/pages/map/editor.vue:139
+msgid "Done (Maj+Enter)"
+msgstr ""
+
+#: ../src/pages/issue/index.vue:21 ../src/pages/issue/index.vue:12
+msgid "elem_index"
+msgstr ""
+
+#: ../src/components/marker-details.vue:76
+msgid "example"
+msgstr ""
+
+#: ../src/pages/map/popup.vue:401
+msgid ""
+"False Positive (Maj+Backspace) - Report the issue as improper, if it is not "
+"an issue according to you. The issue will not be displayed to anyone anymore."
+msgstr ""
+
+#: ../src/components/marker-details.vue:64
+msgid "fix"
+msgstr ""
+
+#: ../src/pages/issue/index.vue:64 ../src/pages/issue/index.vue:14
+msgid "fix_index"
+msgstr ""
+
+#: ../src/pages/map/popup.vue:384
+msgid "Help (F1)"
+msgstr ""
+
+#: ../src/pages/map/top.vue:36
+msgid "HTML list"
+msgstr ""
+
+#: ../src/pages/index.vue:28 ../src/pages/translation.vue:123
+#, fuzzy
+#| msgid "http://wiki.openstreetmap.org/wiki/Osmose"
+msgid "https://wiki.openstreetmap.org/wiki/Osmose"
+msgstr "http://wiki.openstreetmap.org/wiki/Osmose"
+
+#: ../src/pages/issues/index.vue:174
+msgid "Issue filters"
+msgstr ""
+
+#: ../src/components/marker-details.vue:34
+msgid "lat lon"
+msgstr ""
+
+#: ../src/pages/map/items-filters.vue:60 ../src/pages/map/items-filters.vue:2
+msgid "Less advanced filters"
+msgstr ""
+
+#: ../src/pages/issue/index.vue:80 ../src/pages/issue/index.vue:30
+msgid "modify"
+msgstr ""
+
+#: ../src/pages/map/items-filters.vue:126
+msgid "More advanced filters"
+msgstr ""
+
+#: ../src/pages/map/top.vue:362
+msgid "Number of closed issues in this session"
+msgstr ""
+
+#: ../src/pages/map/editor-modal.vue:7
+msgid "Number of objects"
+msgstr ""
+
+#: ../src/components/marker-details.vue:90
+#, fuzzy
+#| msgid "Sources"
+msgid "resource"
+msgstr "Lähtekood"
+
+#: ../src/pages/map/popup.vue:104
+msgid "Severity level {level}"
+msgstr ""
+
+#: ../src/pages/map/top.vue:299 ../src/pages/map/top.vue:312
+#: ../src/pages/map/top.vue:325
+msgid "Severity level {level} issues: ({count})"
+msgstr ""
+
+#: ../src/pages/map/items-filters.vue:166
+msgid ""
+"Show issues which have proposed corrections. Online: A fix that can be "
+"applied using the online Osmose tags editor. JOSM: Fixes that require a more "
+"advanced editor like JOSM. These fixes need a manual repositioning of object "
+"in addition to modifying the tags."
+msgstr ""
+
+#: ../src/pages/map/items-filters.vue:247
+msgid ""
+"Show only issues computed on a specific OSM extract area. Not hierarchical."
+msgstr ""
+
+#: ../src/pages/map/items-filters.vue:200
+msgid "Show only issues of a specific theme."
+msgstr ""
+
+#: ../src/pages/map/items-filters.vue:103
+msgid ""
+"Show only issues with specific severity levels: 1. High, 2. Normal and 3. "
+"Low."
+msgstr ""
+
+#: ../src/components/marker-details.vue:82
+msgid "source code"
+msgstr ""
+
+#: ../src/pages/issue/index.vue:33 ../src/pages/issue/index.vue:24
+msgid "tags"
+msgstr ""
+
+#: ../src/components/marker-details.vue:70
+msgid "trap"
+msgstr ""
+
+#: ../src/pages/issue/index.vue:25 ../src/pages/issue/index.vue:68
+#: ../src/pages/issue/index.vue:16 ../src/pages/issue/index.vue:18
+msgid "type id"
+msgstr ""
+
+#: ../src/pages/issue/index.vue:39 ../src/pages/issue/index.vue:30
+msgid "username"
+msgstr ""
+
+#: ../src/pages/map/index.vue
+msgid ""
+"You have made a large number of corrections. That's great!\n"
+"\n"
+"That may not be your case, but note that Osmose-QA is not intended to be "
+"used for Mechanical Editing. Take a look about that at:\n"
+"- https://wiki.openstreetmap.org/wiki/Automated_edits\n"
+"- https://wiki.openstreetmap.org/wiki/"
+"What%27s_the_problem_with_mechanical_edits%3F"
 msgstr ""

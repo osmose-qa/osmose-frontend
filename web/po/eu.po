@@ -163,7 +163,6 @@ msgstr "grafikoa"
 msgid "Map"
 msgstr "Mapa"
 
-#. #-#-#-#-#  osmose-frontend.pot.nofiles (PACKAGE VERSION)  #-#-#-#-#
 #. TRANSLATORS: 'Set' is used to choose a specific country/item on /errors
 #: ../src/pages/issues/index.vue:395
 msgid "Set"
@@ -1953,7 +1952,7 @@ msgstr ""
 msgid "Building"
 msgstr "eraikin forma"
 
-#: ../src/pages/map/popup.vue:153
+#: ../src/pages/map/popup.vue:153 ../src/pages/map/popup.vue:151
 #, fuzzy
 #| msgid "information on issue"
 msgid "Not an issue"
@@ -1964,6 +1963,236 @@ msgstr "arazoari buruzko informazioa"
 #| msgid "Issue reported on:"
 msgid "Reported on"
 msgstr "Honen berri eman da:"
+
+#: ../src/pages/map/items-filters.vue:65 ../src/pages/map/items-filters.vue:7
+msgid "Area"
+msgstr ""
+
+#: ../src/pages/map/editor.vue:132
+#, fuzzy
+#| msgid "Cancel"
+msgid "Cancel (Esc)"
+msgstr "Etiketa editorea"
+
+#: ../src/components/marker-details.vue:26
+#, fuzzy
+#| msgid "Class id"
+msgid "class"
+msgstr "Klasearen identifikazioa"
+
+#: ../src/pages/issues/index.vue:64
+#, fuzzy
+#| msgid "Less filters"
+msgid "Class filters"
+msgstr "Iragazki gutxiago"
+
+#: ../src/pages/map/popup.vue:421
+#, fuzzy
+#| msgid ""
+#| "After fixing the issue in the OSM data, mark it as done. It will also "
+#| "disappear automatically on the next check."
+msgid ""
+"Corrected (Maj+Enter) - After fixing the issue in the OSM data, mark it as "
+"done. It will also disappear automatically on the next check."
+msgstr ""
+"Arazoa OSMren datuetan finkatu ondoren, egin bezala markatu. Hurrengo "
+"txekean ere automatikoki desagertuko da."
+
+#: ../src/pages/issue/index.vue:74 ../src/pages/issue/index.vue:24
+msgid "create"
+msgstr ""
+
+#: ../src/pages/issue/index.vue:86 ../src/pages/issue/index.vue:36
+#, fuzzy
+#| msgid "delete issue"
+msgid "delete"
+msgstr "arazoa ezabatu"
+
+#: ../src/components/marker-details.vue:58
+#, fuzzy
+#| msgid "details"
+msgid "detail"
+msgstr "xehetasunak"
+
+#: ../src/pages/map/editor.vue:139
+msgid "Done (Maj+Enter)"
+msgstr ""
+
+#: ../src/pages/issue/index.vue:21 ../src/pages/issue/index.vue:12
+msgid "elem_index"
+msgstr ""
+
+#: ../src/components/marker-details.vue:76
+#, fuzzy
+#| msgid "Example"
+msgid "example"
+msgstr "Adibidea"
+
+#: ../src/pages/map/popup.vue:401
+#, fuzzy
+#| msgid ""
+#| "Report the issue as improper, if it is not an issue according to you. The "
+#| "issue will not be displayed to anyone anymore."
+msgid ""
+"False Positive (Maj+Backspace) - Report the issue as improper, if it is not "
+"an issue according to you. The issue will not be displayed to anyone anymore."
+msgstr ""
+"Esaiozu arazoa ez dela egokia, zure arabera ez bada. Kontua ez zaio inori "
+"erakutsiko."
+
+#: ../src/components/marker-details.vue:64
+msgid "fix"
+msgstr ""
+
+#: ../src/pages/issue/index.vue:64 ../src/pages/issue/index.vue:14
+msgid "fix_index"
+msgstr ""
+
+#: ../src/pages/map/popup.vue:384
+#, fuzzy
+#| msgid "Help"
+msgid "Help (F1)"
+msgstr "Laguntza"
+
+#: ../src/pages/map/top.vue:36
+#, fuzzy
+#| msgid "Html list"
+msgid "HTML list"
+msgstr "Html zerrenda"
+
+#: ../src/pages/index.vue:28 ../src/pages/translation.vue:123
+#, fuzzy
+#| msgid "http://wiki.openstreetmap.org/wiki/Osmose"
+msgid "https://wiki.openstreetmap.org/wiki/Osmose"
+msgstr "http://wiki.openstreetmap.org/wiki/Osmose"
+
+#: ../src/pages/issues/index.vue:174
+#, fuzzy
+#| msgid "Less filters"
+msgid "Issue filters"
+msgstr "Iragazki gutxiago"
+
+#: ../src/components/marker-details.vue:34
+msgid "lat lon"
+msgstr ""
+
+#: ../src/pages/map/items-filters.vue:60 ../src/pages/map/items-filters.vue:2
+#, fuzzy
+#| msgid "Less filters"
+msgid "Less advanced filters"
+msgstr "Iragazki gutxiago"
+
+#: ../src/pages/issue/index.vue:80 ../src/pages/issue/index.vue:30
+msgid "modify"
+msgstr ""
+
+#: ../src/pages/map/items-filters.vue:126
+#, fuzzy
+#| msgid "More filters"
+msgid "More advanced filters"
+msgstr "Iragazki gehiago"
+
+#: ../src/pages/map/top.vue:362
+#, fuzzy
+#| msgid "Number of closed makers in this session"
+msgid "Number of closed issues in this session"
+msgstr "Sortzaile itxien kopurua saio honetan"
+
+#: ../src/pages/map/editor-modal.vue:7
+msgid "Number of objects"
+msgstr ""
+
+#: ../src/components/marker-details.vue:90
+#, fuzzy
+#| msgid "source"
+msgid "resource"
+msgstr "jatorria"
+
+#: ../src/pages/map/popup.vue:104
+msgid "Severity level {level}"
+msgstr ""
+
+#: ../src/pages/map/top.vue:299 ../src/pages/map/top.vue:312
+#: ../src/pages/map/top.vue:325
+#, fuzzy
+#| msgid "Level {level} issues ({count})"
+msgid "Severity level {level} issues: ({count})"
+msgstr "{level} mailako arazoak ({count})"
+
+#: ../src/pages/map/items-filters.vue:166
+msgid ""
+"Show issues which have proposed corrections. Online: A fix that can be "
+"applied using the online Osmose tags editor. JOSM: Fixes that require a more "
+"advanced editor like JOSM. These fixes need a manual repositioning of object "
+"in addition to modifying the tags."
+msgstr ""
+
+#: ../src/pages/map/items-filters.vue:247
+msgid ""
+"Show only issues computed on a specific OSM extract area. Not hierarchical."
+msgstr ""
+
+#: ../src/pages/map/items-filters.vue:200
+msgid "Show only issues of a specific theme."
+msgstr ""
+
+#: ../src/pages/map/items-filters.vue:103
+msgid ""
+"Show only issues with specific severity levels: 1. High, 2. Normal and 3. "
+"Low."
+msgstr ""
+
+#: ../src/components/marker-details.vue:82
+#, fuzzy
+#| msgid "Source Code"
+msgid "source code"
+msgstr "Iturburu kodea"
+
+#: ../src/pages/issue/index.vue:33 ../src/pages/issue/index.vue:24
+msgid "tags"
+msgstr ""
+
+#: ../src/components/marker-details.vue:70
+msgid "trap"
+msgstr ""
+
+#: ../src/pages/issue/index.vue:25 ../src/pages/issue/index.vue:68
+#: ../src/pages/issue/index.vue:16 ../src/pages/issue/index.vue:18
+msgid "type id"
+msgstr ""
+
+#: ../src/pages/issue/index.vue:39 ../src/pages/issue/index.vue:30
+#, fuzzy
+#| msgid "Username:"
+msgid "username"
+msgstr "Erabiltzaile izena:"
+
+#: ../src/pages/map/index.vue
+#, fuzzy
+#| msgid ""
+#| "You have made a large number of corrections. That great!\n"
+#| "\n"
+#| "That may not be your case, but note that Osmose-QA is not intended to be "
+#| "used for Mechanical Editing. Take a look about that at:\n"
+#| "- https://wiki.openstreetmap.org/wiki/Automated_edits\n"
+#| "- https://wiki.openstreetmap.org/wiki/"
+#| "What%27s_the_problem_with_mechanical_edits%3F"
+msgid ""
+"You have made a large number of corrections. That's great!\n"
+"\n"
+"That may not be your case, but note that Osmose-QA is not intended to be "
+"used for Mechanical Editing. Take a look about that at:\n"
+"- https://wiki.openstreetmap.org/wiki/Automated_edits\n"
+"- https://wiki.openstreetmap.org/wiki/"
+"What%27s_the_problem_with_mechanical_edits%3F"
+msgstr ""
+"Zuzenketa asko egin dituzu. Primeran!\n"
+"\n"
+"Agian ez da zure kasua, baina kontuan izan Osmose-QA ez dela Edizio "
+"Mekanikorako erabiliko. Begiratu horri hemen: \n"
+"- https://wiki.openstreetmap.org/wiki/Automated_edits \n"
+"- https://wiki.openstreetmap.org/wiki/"
+"What%27s_the_problem_with_mechanical_edits%3F"
 
 #~ msgid "out of boundary"
 #~ msgstr "mugatik kanpo"

@@ -167,7 +167,6 @@ msgstr "數量趨勢圖"
 msgid "Map"
 msgstr "地圖"
 
-#. #-#-#-#-#  osmose-frontend.pot.nofiles (PACKAGE VERSION)  #-#-#-#-#
 #. TRANSLATORS: 'Set' is used to choose a specific country/item on /errors
 #: ../src/pages/issues/index.vue:395
 msgid "Set"
@@ -1920,13 +1919,241 @@ msgstr "源自原始 OSM 資料之問題的中位數延遲時間。"
 msgid "Building"
 msgstr "建物"
 
-#: ../src/pages/map/popup.vue:153
+#: ../src/pages/map/popup.vue:153 ../src/pages/map/popup.vue:151
 msgid "Not an issue"
 msgstr "不是問題"
 
 #: ../src/pages/map/popup.vue:18
 msgid "Reported on"
 msgstr "發現日期："
+
+#: ../src/pages/map/items-filters.vue:65 ../src/pages/map/items-filters.vue:7
+msgid "Area"
+msgstr ""
+
+#: ../src/pages/map/editor.vue:132
+#, fuzzy
+#| msgid "Cancel"
+msgid "Cancel (Esc)"
+msgstr "取消"
+
+#: ../src/components/marker-details.vue:26
+#, fuzzy
+#| msgid "Class id"
+msgid "class"
+msgstr "類別 id"
+
+#: ../src/pages/issues/index.vue:64
+#, fuzzy
+#| msgid "Less filters"
+msgid "Class filters"
+msgstr "更少篩選器"
+
+#: ../src/pages/map/popup.vue:421
+#, fuzzy
+#| msgid ""
+#| "After fixing the issue in the OSM data, mark it as done. It will also "
+#| "disappear automatically on the next check."
+msgid ""
+"Corrected (Maj+Enter) - After fixing the issue in the OSM data, mark it as "
+"done. It will also disappear automatically on the next check."
+msgstr ""
+"在修復OSM資料數據問題後，請將其標記為已完成。如果沒有更多問題，也可能在下次檢"
+"查時自動消失。"
+
+#: ../src/pages/issue/index.vue:74 ../src/pages/issue/index.vue:24
+msgid "create"
+msgstr ""
+
+#: ../src/pages/issue/index.vue:86 ../src/pages/issue/index.vue:36
+#, fuzzy
+#| msgid "delete issue"
+msgid "delete"
+msgstr "刪除問題"
+
+#: ../src/components/marker-details.vue:58
+#, fuzzy
+#| msgid "details"
+msgid "detail"
+msgstr "詳細"
+
+#: ../src/pages/map/editor.vue:139
+msgid "Done (Maj+Enter)"
+msgstr ""
+
+#: ../src/pages/issue/index.vue:21 ../src/pages/issue/index.vue:12
+msgid "elem_index"
+msgstr ""
+
+#: ../src/components/marker-details.vue:76
+#, fuzzy
+#| msgid "Example"
+msgid "example"
+msgstr "例子"
+
+#: ../src/pages/map/popup.vue:401
+#, fuzzy
+#| msgid ""
+#| "Report the issue as improper, if it is not an issue according to you. The "
+#| "issue will not be displayed to anyone anymore."
+msgid ""
+"False Positive (Maj+Backspace) - Report the issue as improper, if it is not "
+"an issue according to you. The issue will not be displayed to anyone anymore."
+msgstr ""
+"若你認為此問題無不適切之處，請回報此問題為不適當。 此問題將不再顯示予任何人。"
+
+#: ../src/components/marker-details.vue:64
+msgid "fix"
+msgstr ""
+
+#: ../src/pages/issue/index.vue:64 ../src/pages/issue/index.vue:14
+msgid "fix_index"
+msgstr ""
+
+#: ../src/pages/map/popup.vue:384
+#, fuzzy
+#| msgid "Help"
+msgid "Help (F1)"
+msgstr "求助"
+
+#: ../src/pages/map/top.vue:36
+#, fuzzy
+#| msgid "Html list"
+msgid "HTML list"
+msgstr "HTML 列表"
+
+#: ../src/pages/index.vue:28 ../src/pages/translation.vue:123
+#, fuzzy
+#| msgid "http://wiki.openstreetmap.org/wiki/Osmose"
+msgid "https://wiki.openstreetmap.org/wiki/Osmose"
+msgstr "http://wiki.openstreetmap.org/wiki/Osmose"
+
+#: ../src/pages/issues/index.vue:174
+#, fuzzy
+#| msgid "Less filters"
+msgid "Issue filters"
+msgstr "更少篩選器"
+
+#: ../src/components/marker-details.vue:34
+msgid "lat lon"
+msgstr ""
+
+#: ../src/pages/map/items-filters.vue:60 ../src/pages/map/items-filters.vue:2
+#, fuzzy
+#| msgid "Less filters"
+msgid "Less advanced filters"
+msgstr "更少篩選器"
+
+#: ../src/pages/issue/index.vue:80 ../src/pages/issue/index.vue:30
+msgid "modify"
+msgstr ""
+
+#: ../src/pages/map/items-filters.vue:126
+#, fuzzy
+#| msgid "More filters"
+msgid "More advanced filters"
+msgstr "更多篩選器"
+
+#: ../src/pages/map/top.vue:362
+#, fuzzy
+#| msgid "Number of closed makers in this session"
+msgid "Number of closed issues in this session"
+msgstr "這次期間關閉的標記"
+
+#: ../src/pages/map/editor-modal.vue:7
+msgid "Number of objects"
+msgstr ""
+
+#: ../src/components/marker-details.vue:90
+#, fuzzy
+#| msgid "source"
+msgid "resource"
+msgstr "來源"
+
+#: ../src/pages/map/popup.vue:104
+msgid "Severity level {level}"
+msgstr ""
+
+#: ../src/pages/map/top.vue:299 ../src/pages/map/top.vue:312
+#: ../src/pages/map/top.vue:325
+#, fuzzy
+#| msgid "Level {level} issues ({count})"
+msgid "Severity level {level} issues: ({count})"
+msgstr "等級{level}問題({count})"
+
+#: ../src/pages/map/items-filters.vue:166
+msgid ""
+"Show issues which have proposed corrections. Online: A fix that can be "
+"applied using the online Osmose tags editor. JOSM: Fixes that require a more "
+"advanced editor like JOSM. These fixes need a manual repositioning of object "
+"in addition to modifying the tags."
+msgstr ""
+
+#: ../src/pages/map/items-filters.vue:247
+msgid ""
+"Show only issues computed on a specific OSM extract area. Not hierarchical."
+msgstr ""
+
+#: ../src/pages/map/items-filters.vue:200
+msgid "Show only issues of a specific theme."
+msgstr ""
+
+#: ../src/pages/map/items-filters.vue:103
+msgid ""
+"Show only issues with specific severity levels: 1. High, 2. Normal and 3. "
+"Low."
+msgstr ""
+
+#: ../src/components/marker-details.vue:82
+#, fuzzy
+#| msgid "Source Code"
+msgid "source code"
+msgstr "原始碼"
+
+#: ../src/pages/issue/index.vue:33 ../src/pages/issue/index.vue:24
+msgid "tags"
+msgstr ""
+
+#: ../src/components/marker-details.vue:70
+msgid "trap"
+msgstr ""
+
+#: ../src/pages/issue/index.vue:25 ../src/pages/issue/index.vue:68
+#: ../src/pages/issue/index.vue:16 ../src/pages/issue/index.vue:18
+msgid "type id"
+msgstr ""
+
+#: ../src/pages/issue/index.vue:39 ../src/pages/issue/index.vue:30
+#, fuzzy
+#| msgid "Username:"
+msgid "username"
+msgstr "使用者名稱："
+
+#: ../src/pages/map/index.vue
+#, fuzzy
+#| msgid ""
+#| "You have made a large number of corrections. That great!\n"
+#| "\n"
+#| "That may not be your case, but note that Osmose-QA is not intended to be "
+#| "used for Mechanical Editing. Take a look about that at:\n"
+#| "- https://wiki.openstreetmap.org/wiki/Automated_edits\n"
+#| "- https://wiki.openstreetmap.org/wiki/"
+#| "What%27s_the_problem_with_mechanical_edits%3F"
+msgid ""
+"You have made a large number of corrections. That's great!\n"
+"\n"
+"That may not be your case, but note that Osmose-QA is not intended to be "
+"used for Mechanical Editing. Take a look about that at:\n"
+"- https://wiki.openstreetmap.org/wiki/Automated_edits\n"
+"- https://wiki.openstreetmap.org/wiki/"
+"What%27s_the_problem_with_mechanical_edits%3F"
+msgstr ""
+"您已經做出大量修正，這樣很好！\n"
+"\n"
+"也許並非您意圖，但 Osmose-QA 並非設計來做出大量編輯，請參閱：\n"
+"- https://wiki.openstreetmap.org/wiki/Automated_edits\n"
+"- https://wiki.openstreetmap.org/wiki/"
+"What%27s_the_problem_with_mechanical_edits%3F"
 
 #~ msgid "out of boundary"
 #~ msgstr "超出邊界"
