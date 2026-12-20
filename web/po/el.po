@@ -11,10 +11,11 @@ msgstr ""
 "Project-Id-Version: Osmose\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2014-03-18 22:25+0100\n"
-"PO-Revision-Date: 2026-12-14 02:51+0000\n"
-"Last-Translator: Jim Kats <jimkats1@users.noreply.hosted.weblate.org>\n"
-"Language-Team: Greek <https://hosted.weblate.org/projects/osmose/frontend/el/"
-">\n"
+"PO-Revision-Date: 2026-12-21 12:51+0000\n"
+"Last-Translator: Frédéric Rodrigo <frodrigo@users.noreply.hosted.weblate.org>"
+"\n"
+"Language-Team: Greek <https://hosted.weblate.org/projects/osmose/frontend/"
+"el/>\n"
 "Language: el\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -41,7 +42,7 @@ msgstr "Βοήθεια στο wiki"
 
 #: ../src/pages/index.vue:28 ../src/pages/translation.vue:123
 msgid "http://wiki.openstreetmap.org/wiki/Osmose"
-msgstr "http://wiki.openstreetmap.org/wiki/Osmose"
+msgstr "https://wiki.openstreetmap.org/wiki/Osmose"
 
 #: ../src/pages/map/top.vue:93
 msgid "Copyright"
@@ -1977,16 +1978,12 @@ msgid "Help (F1)"
 msgstr "Βοήθεια"
 
 #: ../src/pages/map/top.vue:36
-#, fuzzy
-#| msgid "Html list"
 msgid "HTML list"
 msgstr "Λίστα html"
 
 #: ../src/pages/index.vue:28 ../src/pages/translation.vue:123
-#, fuzzy
-#| msgid "http://wiki.openstreetmap.org/wiki/Osmose"
 msgid "https://wiki.openstreetmap.org/wiki/Osmose"
-msgstr "http://wiki.openstreetmap.org/wiki/Osmose"
+msgstr "https://wiki.openstreetmap.org/wiki/Osmose"
 
 #: ../src/pages/issues/index.vue:174
 #, fuzzy
