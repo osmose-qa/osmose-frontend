@@ -14,8 +14,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2014-03-18 22:25+0100\n"
 "PO-Revision-Date: 2026-12-21 12:52+0000\n"
-"Last-Translator: Frédéric Rodrigo <frodrigo@users.noreply.hosted.weblate.org>"
-"\n"
+"Last-Translator: Babos Gábor <gbab@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Hungarian <https://hosted.weblate.org/projects/osmose/"
 "frontend/hu/>\n"
 "Language: hu\n"
@@ -371,7 +370,7 @@ msgstr "egy pontból álló vonal"
 
 #: ../../tools/database/items_menu.txt:5
 msgid "invalid polygon"
-msgstr "érvénytelen terület"
+msgstr "érvénytelen sokszög"
 
 #: ../../tools/database/items_menu.txt:6
 msgid "reverse roundabout"
@@ -610,7 +609,7 @@ msgstr "helynév"
 
 #: ../../tools/database/items_menu.txt:102
 msgid "open polygon"
-msgstr "nyitott terület"
+msgstr "nyitott sokszög"
 
 #: ../../tools/database/items_menu.txt:103
 msgid "duplicated way"
@@ -1439,7 +1438,7 @@ msgid ""
 "Osmose-QA is a quality assurance tool that detects issues in OpenStreetMap "
 "data."
 msgstr ""
-"Az Osmose-QA egy minőségbiztosítási eszköz, amely az OpenStreetMap adatainak "
+"Az Osmose QA egy minőségbiztosítási eszköz, amely az OpenStreetMap adatainak "
 "problémáit észleli."
 
 #: ../src/pages/map/doc.vue:13
@@ -1471,8 +1470,8 @@ msgid ""
 "Feel free to report any problem, idea or new open data you want to add to "
 "Osmose on our Github:"
 msgstr ""
-"Nyugodtan adjon hírt a Github-oldalunkon bármilyen problémáról, ötletről "
-"vagy új nyílt adatról, amelyet hozzá kíván adni az Osmose-hoz:"
+"Nyugodtan adj hírt a Github-oldalunkon bármilyen problémáról, ötletről vagy "
+"új nyílt adatról, amelyet hozzá kívánsz adni az Osmose-hoz:"
 
 #: ../../tools/database/items_menu.txt:151
 msgid "fire hydrant"
@@ -1853,14 +1852,14 @@ msgid ""
 msgstr ""
 "Probléma bejelentése helytelenként.\n"
 "\n"
-"Csak akkor használja, ha az Osmose által jelzett hiba valójában nem az OSM-"
+"Csak akkor használd, ha az Osmose által jelzett hiba valójában nem az OSM-"
 "adatok hibája.\n"
 "\n"
-"Figyelmeztetés: a hiba nem fog többé megjelenni a többi közreműködőnek sem. "
-"Ha nem biztos a dolgában, inkább hagyja nyitva.\n"
+"Figyelmeztetés: a hiba senkinkek sem fog többé megjelenni. Ha nem vagy "
+"biztos a dolgodban, inkább hagyd nyitva.\n"
 "\n"
-"Ha az Osmose sok ehhez hasonló hibát jelenít meg, és Ön nem ért egyet vele, "
-"töltsön ki egy problémalapot (issue) a Githubon, hogy kijavíthassuk."
+"Ha az Osmose sok ehhez hasonló hibát jelenít meg, és nem értesz egyet vele, "
+"tölts ki egy problémalapot (issue) a Githubon, hogy kijavíthassuk."
 
 #: ../../tools/database/items_menu.txt:31
 msgid "building landuse"
@@ -1913,11 +1912,11 @@ msgid ""
 "- https://wiki.openstreetmap.org/wiki/"
 "What%27s_the_problem_with_mechanical_edits%3F"
 msgstr ""
-"Számos javítást elvégzett, ami remek!\n"
+"Számos javítást elvégeztél, ami remek!\n"
 "\n"
-"Mindazonáltal – bár lehet, hogy nem erről van szó – vegye figyelembe, hogy "
-"az Osmose-QA nem tömeges, gépies jellegű szerkesztésre szolgál. Érdemes "
-"ezzel kapcsolatban gondosan elolvasni az alábbiakat:\n"
+"Mindazonáltal – bár lehet, hogy nem erről van szó – vedd figyelembe, hogy az "
+"Osmose QA nem tömeges, gépies jellegű szerkesztésre szolgál. Érdemes ezzel "
+"kapcsolatban gondosan elolvasnod az alábbiakat:\n"
 "• https://wiki.openstreetmap.org/wiki/Automated_edits\n"
 "• https://wiki.openstreetmap.org/wiki/"
 "What%27s_the_problem_with_mechanical_edits%3F"
@@ -1956,93 +1955,72 @@ msgstr "Bejelentve ekkor:"
 
 #: ../src/pages/map/items-filters.vue:65 ../src/pages/map/items-filters.vue:7
 msgid "Area"
-msgstr ""
+msgstr "Terület"
 
 #: ../src/pages/map/editor.vue:132
-#, fuzzy
-#| msgid "Cancel"
 msgid "Cancel (Esc)"
-msgstr "Mégsem"
+msgstr "Mégse (Esc)"
 
 #: ../src/components/marker-details.vue:26
-#, fuzzy
-#| msgid "Class id"
 msgid "class"
-msgstr "Kategória-azonosító"
+msgstr "kategória"
 
 #: ../src/pages/issues/index.vue:64
-#, fuzzy
-#| msgid "Less filters"
 msgid "Class filters"
-msgstr "Kevesebb szűrő"
+msgstr "Kategóriaszűrők"
 
 #: ../src/pages/map/popup.vue:421
-#, fuzzy
-#| msgid ""
-#| "After fixing the issue in the OSM data, mark it as done. It will also "
-#| "disappear automatically on the next check."
 msgid ""
 "Corrected (Maj+Enter) - After fixing the issue in the OSM data, mark it as "
 "done. It will also disappear automatically on the next check."
 msgstr ""
-"Miután a hibát kijavítottad az OSM-adatbázisban, jelöld meg készként. "
-"Automatikusan is eltűnhet a következő ellenőrzéskor, ha már nincs benne hiba."
+"Javítva (Shift+Enter) – Miután javítottad a hibát az OSM-adatokban, jelöld "
+"meg készként. A következő ellenőrzéskor egyébként automatikusan is el fog "
+"tűnni."
 
 #: ../src/pages/issue/index.vue:74 ../src/pages/issue/index.vue:24
 msgid "create"
-msgstr ""
+msgstr "létrehozás"
 
 #: ../src/pages/issue/index.vue:86 ../src/pages/issue/index.vue:36
-#, fuzzy
-#| msgid "delete issue"
 msgid "delete"
-msgstr "hiba törlése"
+msgstr "törlés"
 
 #: ../src/components/marker-details.vue:58
-#, fuzzy
-#| msgid "details"
 msgid "detail"
 msgstr "részletek"
 
 #: ../src/pages/map/editor.vue:139
 msgid "Done (Maj+Enter)"
-msgstr ""
+msgstr "Kész (Shift+Enter)"
 
 #: ../src/pages/issue/index.vue:21 ../src/pages/issue/index.vue:12
 msgid "elem_index"
 msgstr ""
 
 #: ../src/components/marker-details.vue:76
-#, fuzzy
-#| msgid "Example"
 msgid "example"
-msgstr "Példa"
+msgstr "példa"
 
 #: ../src/pages/map/popup.vue:401
-#, fuzzy
-#| msgid ""
-#| "Report the issue as improper, if it is not an issue according to you. The "
-#| "issue will not be displayed to anyone anymore."
 msgid ""
 "False Positive (Maj+Backspace) - Report the issue as improper, if it is not "
 "an issue according to you. The issue will not be displayed to anyone anymore."
 msgstr ""
-"Ha szerinted ez nem hiba, jelöld meg helytelenként. A hiba többé senkinek "
-"sem fog megjelenni."
+"Téves hibajelzés (Shift+Backspace) – Ha szerinted ez nem hiba, jelöld meg "
+"helytelenként (fals pozitívként). A hiba többé senkinek sem fog megjelenni."
 
 #: ../src/components/marker-details.vue:64
 msgid "fix"
-msgstr ""
+msgstr "javítás"
 
 #: ../src/pages/issue/index.vue:64 ../src/pages/issue/index.vue:14
 msgid "fix_index"
 msgstr ""
 
 #: ../src/pages/map/popup.vue:384
-#, fuzzy
-#| msgid "Help"
 msgid "Help (F1)"
-msgstr "Súgó"
+msgstr "Súgó (F1)"
 
 #: ../src/pages/map/top.vue:36
 msgid "HTML list"
@@ -2053,57 +2031,45 @@ msgid "https://wiki.openstreetmap.org/wiki/Osmose"
 msgstr "https://wiki.openstreetmap.org/wiki/Osmose"
 
 #: ../src/pages/issues/index.vue:174
-#, fuzzy
-#| msgid "Less filters"
 msgid "Issue filters"
-msgstr "Kevesebb szűrő"
+msgstr "Problémaszűrők"
 
 #: ../src/components/marker-details.vue:34
 msgid "lat lon"
-msgstr ""
+msgstr "szél., hossz."
 
 #: ../src/pages/map/items-filters.vue:60 ../src/pages/map/items-filters.vue:2
-#, fuzzy
-#| msgid "Less filters"
 msgid "Less advanced filters"
-msgstr "Kevesebb szűrő"
+msgstr "Kevesebb speciális szűrő"
 
 #: ../src/pages/issue/index.vue:80 ../src/pages/issue/index.vue:30
 msgid "modify"
-msgstr ""
+msgstr "módosítás"
 
 #: ../src/pages/map/items-filters.vue:126
-#, fuzzy
-#| msgid "More filters"
 msgid "More advanced filters"
-msgstr "Több szűrő"
+msgstr "Több speciális szűrő"
 
 #: ../src/pages/map/top.vue:362
-#, fuzzy
-#| msgid "Number of closed makers in this session"
 msgid "Number of closed issues in this session"
-msgstr "A munkamenetben lezárt jelölők száma"
+msgstr "A munkamenetben lezárt lehetséges hibák száma"
 
 #: ../src/pages/map/editor-modal.vue:7
 msgid "Number of objects"
-msgstr ""
+msgstr "Objektumok száma"
 
 #: ../src/components/marker-details.vue:90
-#, fuzzy
-#| msgid "source"
 msgid "resource"
-msgstr "forrás"
+msgstr "erőforrás"
 
 #: ../src/pages/map/popup.vue:104
 msgid "Severity level {level}"
-msgstr ""
+msgstr "Súlyosság szintje {level}"
 
 #: ../src/pages/map/top.vue:299 ../src/pages/map/top.vue:312
 #: ../src/pages/map/top.vue:325
-#, fuzzy
-#| msgid "Level {level} issues ({count})"
 msgid "Severity level {level} issues: ({count})"
-msgstr "{level}. szintű lehetséges hibák: {count}"
+msgstr "{level}. súlyossági szintű lehetséges hibák: {count}"
 
 #: ../src/pages/map/items-filters.vue:166
 msgid ""
@@ -2112,57 +2078,53 @@ msgid ""
 "advanced editor like JOSM. These fixes need a manual repositioning of object "
 "in addition to modifying the tags."
 msgstr ""
+"Azon lehetséges hibák megjelenítése, amelyekhez vannak javítási javaslatok. "
+"Online: olyan javítás, amely böngészőből elvégezhető az Osmose online "
+"címkeszerkesztőjével. JOSM: Olyan javítás, amelyhez komolyabb "
+"szerkesztőprogramra, például a JOSM-ra van szükség. Ezeknél a javításoknál a "
+"címkék módosítása mellett az objektum kézi áthelyezése is szükséges."
 
 #: ../src/pages/map/items-filters.vue:247
 msgid ""
 "Show only issues computed on a specific OSM extract area. Not hierarchical."
 msgstr ""
+"Csak az adott OSM területen található lehetséges hibák megjelenítése. Nem "
+"hierarchikus."
 
 #: ../src/pages/map/items-filters.vue:200
 msgid "Show only issues of a specific theme."
-msgstr ""
+msgstr "Egy adott témához kapcsolódó lehetséges hibák megjelenítése."
 
 #: ../src/pages/map/items-filters.vue:103
 msgid ""
 "Show only issues with specific severity levels: 1. High, 2. Normal and 3. "
 "Low."
 msgstr ""
+"Csak adott súlyossági szintű lehetséges hibák megjelenítése: 1. súlyos, 2. "
+"normális, 3. enyhe"
 
 #: ../src/components/marker-details.vue:82
-#, fuzzy
-#| msgid "Source Code"
 msgid "source code"
-msgstr "Forráskód"
+msgstr "forráskód"
 
 #: ../src/pages/issue/index.vue:33 ../src/pages/issue/index.vue:24
 msgid "tags"
-msgstr ""
+msgstr "címkék"
 
 #: ../src/components/marker-details.vue:70
 msgid "trap"
-msgstr ""
+msgstr "csapda"
 
 #: ../src/pages/issue/index.vue:25 ../src/pages/issue/index.vue:68
 #: ../src/pages/issue/index.vue:16 ../src/pages/issue/index.vue:18
 msgid "type id"
-msgstr ""
+msgstr "típus azonosítója"
 
 #: ../src/pages/issue/index.vue:39 ../src/pages/issue/index.vue:30
-#, fuzzy
-#| msgid "Username:"
 msgid "username"
-msgstr "Felhasználónév:"
+msgstr "felhasználónév"
 
 #: ../src/pages/map/index.vue
-#, fuzzy
-#| msgid ""
-#| "You have made a large number of corrections. That great!\n"
-#| "\n"
-#| "That may not be your case, but note that Osmose-QA is not intended to be "
-#| "used for Mechanical Editing. Take a look about that at:\n"
-#| "- https://wiki.openstreetmap.org/wiki/Automated_edits\n"
-#| "- https://wiki.openstreetmap.org/wiki/"
-#| "What%27s_the_problem_with_mechanical_edits%3F"
 msgid ""
 "You have made a large number of corrections. That's great!\n"
 "\n"
@@ -2172,11 +2134,11 @@ msgid ""
 "- https://wiki.openstreetmap.org/wiki/"
 "What%27s_the_problem_with_mechanical_edits%3F"
 msgstr ""
-"Számos javítást elvégzett, ami remek!\n"
+"Számos javítást elvégztél, ami remek!\n"
 "\n"
-"Mindazonáltal – bár lehet, hogy nem erről van szó – vegye figyelembe, hogy "
-"az Osmose-QA nem tömeges, gépies jellegű szerkesztésre szolgál. Érdemes "
-"ezzel kapcsolatban gondosan elolvasni az alábbiakat:\n"
+"Ugyanakkor – bár lehet, hogy nem erről van szó – vedd figyelembe, hogy az "
+"Osmose-QA nem tömeges, gépies jellegű szerkesztésre szolgál. Érdemes ezzel "
+"kapcsolatban gondosan elolvasnod az alábbiakat:\n"
 "• https://wiki.openstreetmap.org/wiki/Automated_edits\n"
 "• https://wiki.openstreetmap.org/wiki/"
 "What%27s_the_problem_with_mechanical_edits%3F"
