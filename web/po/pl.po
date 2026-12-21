@@ -24,8 +24,8 @@ msgstr ""
 "Project-Id-Version: Osmose\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2014-03-18 22:25+0100\n"
-"PO-Revision-Date: 2026-09-23 14:58+0000\n"
-"Last-Translator: Lukas <ox86udoo@duck.com>\n"
+"PO-Revision-Date: 2026-12-21 12:52+0000\n"
+"Last-Translator: maro21 <maro-21@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Polish <https://hosted.weblate.org/projects/osmose/frontend/"
 "pl/>\n"
 "Language: pl\n"
@@ -35,7 +35,7 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n==1 ? 0 : (n%10>=2 && n%10<=4) && "
 "(n%100<12 || n%100>14) ? 1 : n!=1 && (n%10>=0 && n%10<=1) || (n%10>=5 && "
 "n%10<=9) || (n%100>=12 && n%100<=14) ? 2 : 3);\n"
-"X-Generator: Weblate 2026.10.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: ../src/pages/issues/index.vue:23 ../src/pages/issues/index.vue
 msgid "False positives"
@@ -56,7 +56,7 @@ msgstr "Pomoc na wiki"
 
 #: ../src/pages/index.vue:28 ../src/pages/translation.vue:123
 msgid "http://wiki.openstreetmap.org/wiki/Osmose"
-msgstr "http://wiki.openstreetmap.org/wiki/Osmose"
+msgstr "https://wiki.openstreetmap.org/wiki/Osmose"
 
 #: ../src/pages/map/top.vue:93
 msgid "Copyright"
@@ -178,7 +178,6 @@ msgstr "Wykres"
 msgid "Map"
 msgstr "Mapa"
 
-#. #-#-#-#-#  osmose-frontend.pot.nofiles (PACKAGE VERSION)  #-#-#-#-#
 #. TRANSLATORS: 'Set' is used to choose a specific country/item on /errors
 #: ../src/pages/issues/index.vue:395
 msgid "Set"
@@ -214,7 +213,7 @@ msgstr "data"
 
 #: ../src/pages/index.vue:11
 msgid "Help on OSM wiki"
-msgstr "Pomoc na wiki OSM"
+msgstr "Pomoc na OSM Wiki"
 
 #: ../src/pages/index.vue:20
 msgid "False positives list"
@@ -471,7 +470,7 @@ msgstr "oneway"
 
 #: ../../tools/database/items_menu.txt:36
 msgid "parent tag"
-msgstr "tag rodzica"
+msgstr "nadrzędny tag"
 
 #: ../../tools/database/items_menu.txt:37
 msgid "street numbers"
@@ -1487,7 +1486,7 @@ msgstr ""
 
 #: ../../tools/database/items_menu.txt:151
 msgid "fire hydrant"
-msgstr "hydrant pożarowy"
+msgstr "hydrant [FR]"
 
 #: ../../tools/database/items_menu.txt:152
 msgid "fire hydrant, could be integrated"
@@ -1594,7 +1593,7 @@ msgstr "Liczba znalezionych problemów: ponad {count}"
 
 #: ../src/pages/byuser/byuser.vue
 msgid "Statistics for user {user}"
-msgstr "Statystyki użytkownika {users}"
+msgstr "Statystyki użytkownika {user}"
 
 #: ../src/pages/byuser/byuser.vue:45
 msgid ""
@@ -1654,43 +1653,43 @@ msgstr "wolontariusze"
 
 #: ../../tools/database/items_menu.txt:113
 msgid "post office, ref not integrated"
-msgstr "poczta, nr ref. nie zintegrowany"
+msgstr "poczta, nr ref niezintegrowany"
 
 #: ../../tools/database/items_menu.txt:114
 msgid "post box, ref not integrated"
-msgstr "skrzynka pocztowa, nr ref. nie zintegrowany"
+msgstr "skrzynka pocztowa, nr ref niezintegrowany"
 
 #: ../../tools/database/items_menu.txt:116
 msgid "school, ref not integrated"
-msgstr "szkoła, ref nie jest zintegrowany"
+msgstr "szkoła, ref niezintegrowany"
 
 #: ../../tools/database/items_menu.txt:123
 msgid "transport sharing, ref not integrated"
-msgstr "wypożyczalnia pojazdów, ref nie jest zintegrowany"
+msgstr "wypożyczalnia pojazdów, ref niezintegrowany"
 
 #: ../../tools/database/items_menu.txt:124
 msgid "pharmacy, ref not integrated"
-msgstr "apteka, ref nie jest zintegrowany"
+msgstr "apteka, ref niezintegrowany"
 
 #: ../../tools/database/items_menu.txt:125
 msgid "postal code, ref not integrated"
-msgstr "kod pocztowy, ref nie jest zintegrowany"
+msgstr "kod pocztowy, ref niezintegrowany"
 
 #: ../../tools/database/items_menu.txt:127
 msgid "power substation, ref not integrated"
-msgstr "podstacja elektryczna, ref nie jest zintegrowany"
+msgstr "podstacja elektryczna, ref niezintegrowany"
 
 #: ../../tools/database/items_menu.txt:128
 msgid "hospital, ref not integrated"
-msgstr "szpital, ref nie jest zintegrowany"
+msgstr "szpital, ref niezintegrowany"
 
 #: ../../tools/database/items_menu.txt:129
 msgid "social facility, ref not integrated"
-msgstr "ośrodek pomocy społecznej, ref nie jest zintegrowany"
+msgstr "ośrodek pomocy społecznej, ref niezintegrowany"
 
 #: ../../tools/database/items_menu.txt:130
 msgid "medical lab, ref not integrated"
-msgstr "laboratorium medyczne, ref nie jest zintegrowany"
+msgstr "laboratorium medyczne, ref niezintegrowany"
 
 #: ../../tools/database/items_menu.txt:131
 msgid "gas station, ref not integrated"
@@ -1725,7 +1724,7 @@ msgstr "Nie chcesz widzieć znaczników {title}?"
 #. TRANSLATORS: this should be replaced by a abbreviation for 'elements'
 #: ../src/components/issues-list.vue:37
 msgid "elms"
-msgstr "el."
+msgstr "elementy"
 
 #: ../src/pages/map/doc.vue:71
 msgid "Hide from map"
@@ -1801,15 +1800,15 @@ msgstr "Znacznik"
 
 #: ../../tools/database/items_menu.txt:172
 msgid "toilets, could be integrated"
-msgstr "toalety, może być zintegrowane"
+msgstr "toalety, mogą być zintegrowane"
 
 #: ../../tools/database/items_menu.txt:173
 msgid "toilets, need update"
-msgstr "toalety, potrzeba aktualizacja"
+msgstr "toalety, potrzebna aktualizacja"
 
 #: ../../tools/database/items_menu.txt:227
 msgid "natural"
-msgstr "naturalny"
+msgstr "obiekty naturalne"
 
 #: ../src/pages/map/items.vue:5
 msgid "Zoom in to see issues."
@@ -1877,11 +1876,11 @@ msgstr ""
 
 #: ../../tools/database/items_menu.txt:31
 msgid "building landuse"
-msgstr "obszar budynków"
+msgstr "budynek i landuse"
 
 #: ../../tools/database/items_menu.txt:165
 msgid "cycle parking, need update"
-msgstr "parkingi rowerowe wymagają aktualizacji"
+msgstr "parking rowerowy, wymaga aktualizacji"
 
 #: ../../tools/database/items_menu.txt:243
 msgid "openrailwaymap in Germany"
@@ -1901,11 +1900,11 @@ msgstr "specyficzne dla Francji"
 
 #: ../../tools/database/items_menu.txt:247
 msgid "specific Netherlands"
-msgstr "specyficzne dla Niderlandów"
+msgstr "specyficzne dla Holandii"
 
 #: ../src/pages/map/top.vue:360
 msgid "Number of closed makers in this session"
-msgstr ""
+msgstr "Liczba zamkniętych błędów w tej sesji"
 
 #: ../src/pages/map/index.vue
 msgid ""
@@ -1914,7 +1913,7 @@ msgid ""
 "changeset."
 msgstr ""
 "Wprowadziłeś dużą liczbę zmian w edytorze tagów. Zastanów się nad zapisaniem "
-"zmian. Możesz je zapisać wielokrotnie, zachowując ten sam zestaw zmian."
+"zmian. Możesz je zapisywać wielokrotnie, zachowując ten sam zestaw zmian."
 
 #: ../src/pages/map/index.vue
 msgid ""
@@ -1926,6 +1925,15 @@ msgid ""
 "- https://wiki.openstreetmap.org/wiki/"
 "What%27s_the_problem_with_mechanical_edits%3F"
 msgstr ""
+"Wprowadziłeś bardzo dużo poprawek. To świetnie!!\n"
+"\n"
+"Być może nie dotyczy to właśnie ciebie, ale pamiętaj, że Osmose-QA nie jest "
+"przeznaczone do mechanicznych edycji. Więcej informacji na ten temat "
+"znajdziesz pod:\n"
+"– https://wiki.openstreetmap.org/wiki/"
+"Pl:Kodeks_post%C4%99powania_automatyzowanych_edycji\n"
+"– https://wiki.openstreetmap.org/wiki/"
+"Pl:Co_jest_nie_tak_z_mechanicznymi_edycjami%3F"
 
 #: ../src/pages/translation.vue:21
 msgid "Translation is done on {Weblate}"
@@ -1936,38 +1944,220 @@ msgid "You can create a new language directly on {Weblate}."
 msgstr "Nowy język można dodać bezpośrednio na {Weblate}."
 
 #: ../src/pages/map/doc.vue:26
-#, fuzzy
-#| msgid ""
-#| "In no case Osmose-QA should provide you the absolute right way to map, "
-#| "always keep a critical eye."
 msgid ""
 "In no case does Osmose-QA tell you the absolute right way to map. Always "
 "keep a critical eye."
 msgstr ""
-"Osmose tylko podpowiada, gdzie mogą występować błędy. Nie poprawiaj mapy pod "
-"to narzędzie, a tylko błędy, które rozumiesz i wiesz jak poprawić."
+"Osmose w żadnym wypadku nie wskazuje jedynego słusznego sposobu tagowania, a "
+"tylko podpowiada, gdzie mogą występować błędy. Nie poprawiaj mapy pod to "
+"narzędzie, a tylko błędy, które rozumiesz i wiesz jak poprawić."
 
 #: ../src/pages/map/top.vue:261 ../src/pages/map/top.vue:262
 msgid "Median latency of issues from original OSM data."
 msgstr ""
+"Mediana opóźnienia wystąpienia problemów na podstawie oryginalnych danych "
+"OSM."
 
 #: ../../tools/database/categories_menu.txt:1
-#, fuzzy
-#| msgid "building shape"
 msgid "Building"
-msgstr "kształt budynku"
+msgstr "Budynki"
 
-#: ../src/pages/map/popup.vue:153
-#, fuzzy
-#| msgid "information on issue"
+#: ../src/pages/map/popup.vue:153 ../src/pages/map/popup.vue:151
 msgid "Not an issue"
-msgstr "informacja o błędzie"
+msgstr "To nie błąd"
 
 #: ../src/pages/map/popup.vue:18
-#, fuzzy
-#| msgid "Issue reported on:"
 msgid "Reported on"
-msgstr "Problem wykryto:"
+msgstr "Problem wykryto"
+
+#: ../src/pages/map/items-filters.vue:65 ../src/pages/map/items-filters.vue:7
+msgid "Area"
+msgstr "Obszar"
+
+#: ../src/pages/map/editor.vue:132
+msgid "Cancel (Esc)"
+msgstr "Anuluj (Esc)"
+
+#: ../src/components/marker-details.vue:26
+msgid "class"
+msgstr "identyfikator klasy"
+
+#: ../src/pages/issues/index.vue:64
+msgid "Class filters"
+msgstr "Filtry klasy"
+
+#: ../src/pages/map/popup.vue:421
+msgid ""
+"Corrected (Maj+Enter) - After fixing the issue in the OSM data, mark it as "
+"done. It will also disappear automatically on the next check."
+msgstr ""
+"Po naprawieniu błędu na OSM, oznacz jako zrobione. Ten problem zniknie też "
+"automatycznie po następnym sprawdzeniu, jeśli nie będzie już błędu."
+
+#: ../src/pages/issue/index.vue:74 ../src/pages/issue/index.vue:24
+msgid "create"
+msgstr "tagi dodane"
+
+#: ../src/pages/issue/index.vue:86 ../src/pages/issue/index.vue:36
+msgid "delete"
+msgstr "tagi usunięte"
+
+#: ../src/components/marker-details.vue:58
+msgid "detail"
+msgstr "szczegóły"
+
+#: ../src/pages/map/editor.vue:139
+msgid "Done (Maj+Enter)"
+msgstr "OK"
+
+#: ../src/pages/issue/index.vue:21 ../src/pages/issue/index.vue:12
+msgid "elem_index"
+msgstr "elem_index"
+
+#: ../src/components/marker-details.vue:76
+msgid "example"
+msgstr "przykład"
+
+#: ../src/pages/map/popup.vue:401
+msgid ""
+"False Positive (Maj+Backspace) - Report the issue as improper, if it is not "
+"an issue according to you. The issue will not be displayed to anyone anymore."
+msgstr ""
+"Zgłoś ten problem jako niewłaściwy, jeśli według ciebie to nie błąd. Problem "
+"nie będzie się już wyświetlał."
+
+#: ../src/components/marker-details.vue:64
+msgid "fix"
+msgstr "jak poprawić"
+
+#: ../src/pages/issue/index.vue:64 ../src/pages/issue/index.vue:14
+msgid "fix_index"
+msgstr "fix_index"
+
+#: ../src/pages/map/popup.vue:384
+msgid "Help (F1)"
+msgstr "Pomoc (F1)"
+
+#: ../src/pages/map/top.vue:36
+msgid "HTML list"
+msgstr "Lista HTML"
+
+#: ../src/pages/index.vue:28 ../src/pages/translation.vue:123
+msgid "https://wiki.openstreetmap.org/wiki/Osmose"
+msgstr "https://wiki.openstreetmap.org/wiki/Osmose"
+
+#: ../src/pages/issues/index.vue:174
+msgid "Issue filters"
+msgstr "Filtry problemu"
+
+#: ../src/components/marker-details.vue:34
+msgid "lat lon"
+msgstr "współrzędne"
+
+#: ../src/pages/map/items-filters.vue:60 ../src/pages/map/items-filters.vue:2
+msgid "Less advanced filters"
+msgstr "Mniej filtrów"
+
+#: ../src/pages/issue/index.vue:80 ../src/pages/issue/index.vue:30
+msgid "modify"
+msgstr "tagi zmienione"
+
+#: ../src/pages/map/items-filters.vue:126
+msgid "More advanced filters"
+msgstr "Więcej filtrów"
+
+#: ../src/pages/map/top.vue:362
+msgid "Number of closed issues in this session"
+msgstr "Liczba zamkniętych błędów w tej sesji"
+
+#: ../src/pages/map/editor-modal.vue:7
+msgid "Number of objects"
+msgstr "Liczba obiektów"
+
+#: ../src/components/marker-details.vue:90
+msgid "resource"
+msgstr "źródło"
+
+#: ../src/pages/map/popup.vue:104
+msgid "Severity level {level}"
+msgstr "Problemy poziomu ważności {level}"
+
+#: ../src/pages/map/top.vue:299 ../src/pages/map/top.vue:312
+#: ../src/pages/map/top.vue:325
+msgid "Severity level {level} issues: ({count})"
+msgstr "Problemy poziomu ważności {level} ({count})"
+
+#: ../src/pages/map/items-filters.vue:166
+msgid ""
+"Show issues which have proposed corrections. Online: A fix that can be "
+"applied using the online Osmose tags editor. JOSM: Fixes that require a more "
+"advanced editor like JOSM. These fixes need a manual repositioning of object "
+"in addition to modifying the tags."
+msgstr ""
+"Pokaż problemy, do których zaproponowano poprawki. Online: poprawka, którą "
+"można wprowadzić za pomocą internetowego edytora tagów Osmose. JOSM: "
+"poprawki wymagające użycia bardziej zaawansowanego edytora, takiego jak "
+"JOSM. W przypadku tych poprawek oprócz modyfikacji tagów konieczne jest "
+"ręczne przesunięcie obiektu."
+
+#: ../src/pages/map/items-filters.vue:247
+msgid ""
+"Show only issues computed on a specific OSM extract area. Not hierarchical."
+msgstr ""
+"Pokaż tylko problemy występujące na określonym obszarze. Bez hierarchii."
+
+#: ../src/pages/map/items-filters.vue:200
+msgid "Show only issues of a specific theme."
+msgstr "Pokaż tylko problemy poświęcone konkretnemu tematowi."
+
+#: ../src/pages/map/items-filters.vue:103
+msgid ""
+"Show only issues with specific severity levels: 1. High, 2. Normal and 3. "
+"Low."
+msgstr ""
+"Pokaż tylko problemy o określonych poziomach ważności: 1. Wysoki, 2. "
+"Normalny i 3. Niski."
+
+#: ../src/components/marker-details.vue:82
+msgid "source code"
+msgstr "kod źródłowy"
+
+#: ../src/pages/issue/index.vue:33 ../src/pages/issue/index.vue:24
+msgid "tags"
+msgstr "tagi"
+
+#: ../src/components/marker-details.vue:70
+msgid "trap"
+msgstr "możliwe pułapki"
+
+#: ../src/pages/issue/index.vue:25 ../src/pages/issue/index.vue:68
+#: ../src/pages/issue/index.vue:16 ../src/pages/issue/index.vue:18
+msgid "type id"
+msgstr "Link OSM"
+
+#: ../src/pages/issue/index.vue:39 ../src/pages/issue/index.vue:30
+msgid "username"
+msgstr "nazwa użytkownika"
+
+#: ../src/pages/map/index.vue
+msgid ""
+"You have made a large number of corrections. That's great!\n"
+"\n"
+"That may not be your case, but note that Osmose-QA is not intended to be "
+"used for Mechanical Editing. Take a look about that at:\n"
+"- https://wiki.openstreetmap.org/wiki/Automated_edits\n"
+"- https://wiki.openstreetmap.org/wiki/"
+"What%27s_the_problem_with_mechanical_edits%3F"
+msgstr ""
+"Wprowadziłeś bardzo dużo poprawek. To świetnie!!\n"
+"\n"
+"Być może nie dotyczy to właśnie ciebie, ale pamiętaj, że Osmose-QA nie jest "
+"przeznaczone do mechanicznych edycji. Więcej informacji na ten temat "
+"znajdziesz pod:\n"
+"– https://wiki.openstreetmap.org/wiki/"
+"Pl:Kodeks_post%C4%99powania_automatyzowanych_edycji\n"
+"– https://wiki.openstreetmap.org/wiki/"
+"Pl:Co_jest_nie_tak_z_mechanicznymi_edycjami%3F"
 
 #~ msgid "out of boundary"
 #~ msgstr "poza granicą"
